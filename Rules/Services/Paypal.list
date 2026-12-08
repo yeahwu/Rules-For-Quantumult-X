@@ -1,5 +1,30 @@
-# > PayPal
+# ==========================================================
+# Quantumult X 分流规则：PayPal (含 Braintree 结账网关 & Xoom)
+# 更新：2026-12-08
+# ==========================================================
+
 user-agent,PayPal*,PayPal
+
+# > PayPal 核心主域、短链与静态资源
 host-suffix,paypal.com,PayPal
+host-suffix,paypal.com.hk,PayPal
 host-suffix,paypal.me,PayPal
 host-suffix,paypalobjects.com,PayPal
+host-suffix,pypl.com,PayPal
+host-suffix,paypal-mktg.com,PayPal
+host-suffix,paypal-communication.com,PayPal
+host-suffix,paypalhere.com,PayPal
+host-suffix,paypal-network.org,PayPal
+
+# > Braintree（PayPal 旗下内嵌收单与信用卡结账网关）
+host-suffix,braintreegateway.com,PayPal
+host-suffix,braintreepayments.com,PayPal
+host-suffix,braintree-api.com,PayPal
+
+# > Xoom（PayPal 旗下跨境汇款）
+host-suffix,xoom.com,PayPal
+host-suffix,s-xoom.com,PayPal
+
+# > 可选：Venmo 与关键词兜底（按需启用）
+# host-suffix,venmo.com,PayPal
+# host-keyword,paypal,PayPal

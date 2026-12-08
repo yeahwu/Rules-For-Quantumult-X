@@ -1,23 +1,46 @@
-# > Spotify
-# 请注意，导入此规则将自动创建名为[Spotify]的策略组
+# ==========================================================
+# Quantumult X 分流规则：Spotify
+# 更新：2026-12-08
+# 请注意，导入此规则将自动创建名为 [Spotify] 的策略组
+# ==========================================================
+
+# > 直连修复（必须置于 spotify.com 主后缀上方才生效）
+host-suffix,ap.spotify.com,DIRECT
+
 user-agent,Spotify*,Spotify
-host-wildcard,*-spotify-com,Spotify
-host-suffix,pscdn.co,Spotify
-host-suffix,scdn.co,Spotify
+
+# > Spotify 核心主域与新版分享短链
 host-suffix,spotify.com,Spotify
+host-suffix,scdn.co,Spotify
+host-suffix,pscdn.co,Spotify
 host-suffix,spoti.fi,Spotify
+host-suffix,spotify.link,Spotify
+host-suffix,spotify.app.link,Spotify
+host-suffix,spotifycdn.com,Spotify
 host-suffix,spotifycdn.net,Spotify
+
+# > 音频流 CDN 与周边域名
+host,audio4-ak-spotify-com.akamaized.net,Spotify
+host,heads-ak-spotify-com.akamaized.net,Spotify
+host,spotify.com.edgesuite.net,Spotify
+host,spotify.map.fastly.net,Spotify
+host,spotify.map.fastlylb.net,Spotify
+host,cdn-spotify-experiments.conductrics.com,Spotify
 host-suffix,audio-ak-spotify-com.akamaized.net,Spotify
-host-suffix,byspotify.com,Spotify
 host-suffix,heads4-ak-spotify-com.akamaized.net,Spotify
 host-suffix,spotify-com.akamaized.net,Spotify
+host-suffix,byspotify.com,Spotify
 host-suffix,spotify-everywhere.com,Spotify
 host-suffix,spotify.design,Spotify
-host-suffix,spotifycdn.com,Spotify
 host-suffix,spotifycharts.com,Spotify
 host-suffix,spotifycodes.com,Spotify
 host-suffix,spotifyforbrands.com,Spotify
 host-suffix,spotifyjobs.com,Spotify
-ip-cidr,35.186.224.47/32,Spotify
-# 直连修复
-host-suffix,ap.spotify.com,DIRECT
+host-suffix,spotifynewsroom.jp,Spotify
+host-suffix,spotilocal.com,Spotify
+host-suffix,tospotify.com,Spotify
+host-keyword,-spotify-com,Spotify
+
+# > Spotify 专用 IP（带 no-resolve）
+ip-cidr,35.186.224.47/32,Spotify,no-resolve
+ip-cidr,104.154.127.126/32,Spotify,no-resolve
