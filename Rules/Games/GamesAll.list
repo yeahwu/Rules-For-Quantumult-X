@@ -14,7 +14,6 @@ host-suffix,blizzard.com,Domestic
 host-suffix,fanatical.com,Game
 
 # Steam
-host,api.steampowered.com,Game
 host-suffix,steamcommunity.com,Game
 host-suffix,steampowered.com,Game
 host-suffix,steamstatic.com,Game
@@ -22,7 +21,6 @@ host-suffix,steam-chat.com,Game
 host-suffix,steamgames.com,Game
 host-suffix,steamusercontent.com,Game
 host-suffix,steamcontent.com,Game
-host-suffix,steamstatic.com,Game
 host-suffix,steamcdn-a.akamaihd.net,Game
 host-suffix,steamstat.us,Game
 

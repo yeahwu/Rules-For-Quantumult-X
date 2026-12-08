@@ -43,7 +43,6 @@ host-suffix,mzstatic.com,Apple
 # > Apple Developer
 host-wildcard,appleworldwidedeveloper.*.net,Apple
 host-suffix,adcdownload.apple.com,Apple Domestic
-host-suffix,developer.apple.com,Apple
 
 # > Beats
 
@@ -79,17 +78,13 @@ host-wildcard,*-content.icloud.com.cn,Apple
 
 # > Apple Services
 # >> DNS Service
-host-suffix,doh.dns.apple.com,Apple
 
 # >> Location Service
-host-suffix,ls.apple.com,Apple
 
 # >> Push Service
-host,init-p01md.apple.com,Apple
 host-wildcard,init*.push.apple.com,Apple
 host-wildcard,init*.push-apple.com.akadns.net,Apple
 host-suffix,courier-push-apple.com.akadns.net,Apple
-host-suffix,push.apple.com,Apple
 
 # >> Other Service
 HOST,amp-api.apps.apple.com,Apple Domestic
@@ -97,17 +92,9 @@ host,api.smoot.apple.cn,OutSide
 host-suffix,safebrowsing.apple,Apple
 
 # > Apple Music
-host,hls.itunes.apple.com,Apple Music
-host,aod.itunes.apple.com,Apple Music
-host,mvod.itunes.apple.com,Apple Music
 host-suffix,itunes.apple.com,Apple Music
 host-suffix,music.apple.com,Apple Music
-host-suffix,play.itunes.apple.com,Apple Music
 host-suffix,phobos.apple.com,Apple Music
-host-suffix,radio.itunes.apple.com,Apple Music
-host-suffix,radio-activity.itunes.apple.com,Apple Music
-host-suffix,radio-services.itunes.apple.com,Apple Music
-host-suffix,streamingaudio.itunes.apple.com,Apple Music
 
 # > Apple Kit
 host-suffix,apple-cloudkit.com,Apple
@@ -115,13 +102,10 @@ host-suffix,apple-mapkit.com,Apple Domestic
 host-suffix,apple-livephotoskit.com,Apple
 
 # > Apple Resources Server
-host,testflight.apple.com,Apple
 host-suffix,appldnld.apple.com,Apple Domestic
-host-suffix,secure-appldnld.apple.com,Apple
 host-suffix,itunesu.assets.itunes.com,OutSide
 
 # > Apple CDNs
-host,updates-http.cdn-apple.com,Apple Domestic
 host-suffix,apple-support.akadns.net,Apple
 host-suffix,appldnld.apple.com.edgesuite.net,Apple
 host-suffix,apple.com.akadns.net,Apple
@@ -132,12 +116,10 @@ host-suffix,apple.com.mwcname.com,Apple Domestic
 host-suffix,apple.com.mwcloudcdn.com,Apple Domestic
 host-suffix,cdn-apple.com,Apple Domestic
 host-suffix,cdn-apple.com.akadns.net,Apple
-host-suffix,isu.apple.com.akadns.net,Apple
 host-suffix,itunes-apple.com.akadns.net,OutSide
 host-suffix,itunes.com.edgekey.net,OutSide
 host-suffix,origin-apple.com.akadns.net,Apple
 host-suffix,push-apple.com.akadns.net,Apple 
-host-suffix,prod-support.apple-support.akadns.net,Apple
 
 #以下内容规则需要通过代理访问
 host,news-assets.apple.com,OutSide

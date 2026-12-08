@@ -27,7 +27,6 @@ host-suffix,jdpay.com,proxy
 host-suffix,360buyimg.com,proxy
 
 # >> 滴滴
-host-suffix,didi.cn,proxy
 host-suffix,didiglobal.com,proxy
 host-suffix,udache.com,proxy
 host-suffix,xiaojukeji.com,proxy
@@ -35,7 +34,6 @@ host-suffix,xiaojukeji.com,proxy
 # >> 金山 & 小米
 host-suffix,iciba.com,proxy
 host-suffix,ksosoft.com,proxy
-host-suffix,wps.cn,proxy
 host-suffix,mi.com,proxy
 host-suffix,miui.com,proxy
 host-suffix,miwifi.com,proxy
@@ -120,9 +118,7 @@ host-suffix,ydstatic.com,proxy
 # >> 新浪
 host-suffix,sina.com,proxy
 host-suffix,sinaapp.com,proxy
-host-suffix,sinaimg.cn,proxy
 host-suffix,sinaimg.com,proxy
-host-suffix,weibo.cn,proxy
 host-suffix,weibo.com,proxy
 host-suffix,weibocdn.com,proxy
 
@@ -142,11 +138,9 @@ host-suffix,zhihu.com,proxy
 host-suffix,zhimg.com,proxy
 
 # 其他常用网站直连
-host-suffix,12306.cn,proxy
 host-suffix,36kr.com,proxy
 host-suffix,58.com,proxy
 host-suffix,acfun.tv,proxy
-host-suffix,acfun.cn,proxy
 host-suffix,api.crisp.chat,proxy
 host-suffix,appstore.com,proxy
 host-suffix,abchina.com,proxy
@@ -192,7 +186,6 @@ host-suffix,frdic.com,proxy
 host-suffix,futu5.com,proxy
 host-suffix,futunn.com,proxy
 host-suffix,geetest.com,proxy
-host-suffix,google.cn,proxy
 host-suffix,geilicdn.com,proxy
 host-suffix,gifshow.com,proxy
 host-suffix,godic.net,proxy
@@ -212,7 +205,6 @@ host-suffix,jianshu.io,proxy
 host-suffix,jianshuapi.com,proxy
 host-suffix,kaiyanapp.com,proxy
 host-suffix,kaspersky-labs.com,proxy
-host-suffix,kaspersky.com.cn,proxy
 host-suffix,keepcdn.com,proxy
 host-suffix,kkmh.com,proxy
 host-suffix,kuaidi100.com,proxy
@@ -225,7 +217,6 @@ host-suffix,mobike.com,proxy
 host-suffix,mubu.com,proxy
 host-suffix,myzaker.com,proxy
 host-suffix,meizu.com,proxy
-host-suffix,mi.com,proxy
 host-suffix,miaopai.com,proxy
 host-suffix,mob.com,proxy
 host-suffix,moke.com,proxy
@@ -257,7 +248,6 @@ host-suffix,seafile.com,proxy
 host-suffix,smzdm.com,proxy
 host-suffix,s-reader.com,proxy
 host-suffix,sspai.com,proxy
-host-suffix,suning.com,proxy
 host-suffix,takungpao.com,proxy
 host-suffix,tianyancha.com,proxy
 host-suffix,tietuku.com,proxy
@@ -296,9 +286,6 @@ host-suffix,acgvideo.com,proxy
 host-suffix,akadns.net,proxy
 host-suffix,ccgslb.com,proxy
 host-suffix,ccgslb.net,proxy
-host-suffix,ccgslb.com.cn,proxy
-host-suffix,download.jetbrains.com.cn,proxy
-host-suffix,download-cdn.jetbrains.com.cn,proxy
 host-suffix,ourdvs.com,proxy
 host-suffix,qiniucdn.com,proxy
 host-suffix,qyerstatic.com,proxy

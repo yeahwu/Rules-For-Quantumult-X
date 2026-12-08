@@ -1404,7 +1404,6 @@ host-suffix,s.360.cn,reject
 host-suffix,s.so.360.cn,reject
 host-suffix,s.union.360.cn,reject
 host-suffix,se.360.cn,reject
-host-suffix,act.commercial.shouji.360.cn,reject
 host-suffix,ad.dev.360.cn,reject
 host-suffix,gamebox.360.cn,reject
 host-suffix,adapi.shouji.360.cn,reject
@@ -1438,9 +1437,7 @@ host-suffix,soft.data.weather.360.cn,reject
 host-suffix,softdl4.360.cn,reject
 host-suffix,stat.m.360.cn,reject
 host-suffix,stat.tf.360.cn,reject
-host-suffix,stats.guess.tf.360.cn,reject
 host-suffix,tr.p.360.cn,reject
-host-suffix,tracking.v.tf.360.cn,reject
 host-suffix,u.api.look.360.cn,reject
 host-suffix,v.tf.360.cn,reject
 host-suffix,mclean.f.360.cn,reject

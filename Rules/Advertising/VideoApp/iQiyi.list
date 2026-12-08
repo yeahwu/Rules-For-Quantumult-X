@@ -4,12 +4,10 @@ host-suffix,a.ckm.iqiyi.com,AdBlock
 host-suffix,ad.m.iqiyi.com,AdBlock
 host-suffix,afp.iqiyi.com,AdBlock
 host-suffix,androidgo.duapp.com,AdBlock
-host-suffix,api.cupid.iqiyi.com,AdBlock
 host-suffix,api.cupid.qiyi.com,AdBlock
 host-suffix,c.uaa.iqiyi.com,AdBlock
 host-suffix,cloudpush.iqiyi.com,AdBlock
 host-suffix,cm.passport.iqiyi.com,AdBlock
-host-suffix,count.game.pps.tv,AdBlock
 host-suffix,cupid.iqiyi.com,AdBlock
 host-suffix,emoticon.sns.iqiyi.com,AdBlock
 host-suffix,game.pps.tv,AdBlock
@@ -22,8 +20,6 @@ host-suffix,msg.iqiyi.com,AdBlock
 host-suffix,msg.video.qiyi.com,AdBlock
 host-suffix,msg2.video.qiyi.com,AdBlock
 host-suffix,msga.71.am,AdBlock
-host-suffix,msga.cupid.iqiyi.com,AdBlock
-host-suffix,nl.notice.iqiyi.com,AdBlock
 host-suffix,nl.rcd.iqiyi.com,AdBlock
 host-suffix,notice.iqiyi.com,AdBlock
 host-suffix,noxagile.duapp.com,AdBlock
@@ -32,7 +28,6 @@ host-suffix,policy.video.iqiyi.com,AdBlock
 host-suffix,static.g.iqiyi.com,AdBlock
 host-suffix,static.g.ppstream.com,AdBlock
 host-suffix,store.iqiyi.com,AdBlock
-host-suffix,t7z.cupid.iqiyi.com,AdBlock
 host-suffix,tracker.sns.iqiyi.com,AdBlock
 host-suffix,yuedu.iqiyi.com,AdBlock
 

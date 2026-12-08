@@ -7,15 +7,10 @@ host,aod-hls-uk-live.akamaized.net,BBC
 host,as-dash-uk-live.akamaized.net,BBC
 host,as-hls-uk-live.akamaized.net,BBC
 host,vod-dash-uk-live.akamaized.net,BBC
-host,vod-dash-uk-live.bbcfmt.hs.llnwd.net,BBC
 host,vod-dash-ww-live.akamaized.net,BBC
-host,vod-dash-ww-live.bbcfmt.s.llnwi.net,BBC
-host,vod-hls-uk-live.akamaized.net,BBC
 host,vod-sub-uk-live.akamaized.net,BBC
 host,vod-thumb-uk-live.akamaized.net,BBC
-host,vod-thumb-uk-live.bbcfmt.hs.llnwd.net,BBC
 host,vod-thumb-ww-live.akamaized.net,BBC
-host,vod-thumb-ww-live.bbcfmt.s.llnwi.net,BBC
 host,vs-cmaf-push-uk-live.akamaized.net,BBC
 host-keyword,bbcfmt,BBC
 host-keyword,uk-live,BBC

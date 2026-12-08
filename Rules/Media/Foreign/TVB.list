@@ -5,14 +5,12 @@ user-agent,Viu*,TVB
 user-agent,TVB*,TVB
 user-agent,*nowe*,TVB
 user-agent,*PCCW*,TVB
-user-agent,*pccw*,TVB
 host,edge.api.brightcove.com,TVB
 host,bcbolt446c5271-a.akamaihd.net,TVB
 host-suffix,mytvsuper.com,TVB
 host-keyword,nowtv100,TVB
 host-keyword,rthklive,TVB
 host-suffix,TVB.com,TVB
-host-suffix,tvb.com,TVB
 host-suffix,bcbolthboa-a.akamaihd.net,TVB
 host-suffix,boltdns.net,TVB
 host-suffix,now.com,TVB

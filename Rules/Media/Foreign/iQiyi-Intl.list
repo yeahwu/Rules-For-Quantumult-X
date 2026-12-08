@@ -11,8 +11,6 @@ host-suffix,inter.iqiyi.com,iQiyi-Intl
 host-suffix,inter.ptqy.gitv.tv,iQiyi-Intl
 host-suffix,intl.iqiyi.com,iQiyi-Intl
 host-suffix,iq.com,iQiyi-Intl
-host,intl-rcd.iqiyi.com,iQiyi-Intl
-host,intl-subscription.iqiyi.com,iQiyi-Intl 
 ip-cidr,23.40.241.251/32,iQiyi-Intl
 ip-cidr,23.40.242.10/32,iQiyi-Intl
 ip-cidr,23.59.252.0/24,iQiyi-Intl

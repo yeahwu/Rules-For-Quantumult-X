@@ -2,7 +2,6 @@
 host-suffix,kakao.com,Kakao Talk
 host-suffix,kakaocorp.com,Kakao Talk
 host-suffix,kakao.co.kr,Kakao Talk
-host-suffix,kakao.com,Kakao Talk
 host-suffix,kakaocdn.net,Kakao Talk
 ip-cidr,1.201.0.0/24,Kakao Talk
 ip-cidr,103.246.56.0/22,Kakao Talk

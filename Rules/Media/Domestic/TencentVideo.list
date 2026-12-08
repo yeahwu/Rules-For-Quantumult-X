@@ -23,11 +23,9 @@ host,yoo.gtimg.com,TencentVideo
 host-suffix,pgdt.gtimg.cn,TencentVideo
 host-suffix,qqvideo.gtimg.com,TencentVideo
 host-suffix,v.smtcdns.com,TencentVideo
-host-suffix,vv.video.qq.com,TencentVideo
 
 
 # > 弹幕相关
-host-suffix,mfm.video.qq.com,TencentVideo
 
 # > Other
 host,ios.video.mpush.qq.com,TencentVideo

@@ -28,7 +28,6 @@ host-suffix,jdpay.com,direct
 host-suffix,360buyimg.com,direct
 
 # >> 滴滴
-host-suffix,didi.cn,direct
 host-suffix,didiglobal.com,direct
 host-suffix,udache.com,direct
 host-suffix,xiaojukeji.com,direct
@@ -36,7 +35,6 @@ host-suffix,xiaojukeji.com,direct
 # >> 金山 & 小米
 host-suffix,iciba.com,direct
 host-suffix,ksosoft.com,direct
-host-suffix,wps.cn,direct
 host-suffix,mi.com,direct
 host-suffix,miui.com,direct
 host-suffix,miwifi.com,direct
@@ -121,9 +119,7 @@ host-suffix,ydstatic.com,direct
 # >> 新浪
 host-suffix,sina.com,direct
 host-suffix,sinaapp.com,direct
-host-suffix,sinaimg.cn,direct
 host-suffix,sinaimg.com,direct
-host-suffix,weibo.cn,direct
 host-suffix,weibo.com,direct
 host-suffix,weibocdn.com,direct
 
@@ -147,11 +143,9 @@ host-suffix,zhihu.com,direct
 host-suffix,zhimg.com,direct
 
 # 其他常用网站直连
-host-suffix,12306.cn,direct
 host-suffix,36kr.com,direct
 host-suffix,58.com,direct
 host-suffix,acfun.tv,direct
-host-suffix,acfun.cn,direct
 host-suffix,api.crisp.chat,direct
 host-suffix,appstore.com,direct
 host-suffix,abchina.com,direct
@@ -198,7 +192,6 @@ host-suffix,frdic.com,direct
 host-suffix,futu5.com,direct
 host-suffix,futunn.com,direct
 host-suffix,geetest.com,direct
-host-suffix,google.cn,direct
 host-suffix,geilicdn.com,direct
 host-suffix,gifshow.com,direct
 host-suffix,godic.net,direct
@@ -220,7 +213,6 @@ host-suffix,jianshu.io,direct
 host-suffix,jianshuapi.com,direct
 host-suffix,kaiyanapp.com,direct
 host-suffix,kaspersky-labs.com,direct
-host-suffix,kaspersky.com.cn,direct
 host-suffix,keepcdn.com,direct
 host-suffix,kkmh.com,direct
 host-suffix,kuaidi100.com,direct
@@ -236,7 +228,6 @@ host-suffix,mobike.com,direct
 host-suffix,mubu.com,direct
 host-suffix,myzaker.com,direct
 host-suffix,meizu.com,direct
-host-suffix,mi.com,direct
 host-suffix,miaopai.com,direct
 host-suffix,mob.com,direct
 host-suffix,moke.com,direct
@@ -268,7 +259,6 @@ host-suffix,seafile.com,direct
 host-suffix,smzdm.com,direct
 host-suffix,s-reader.com,direct
 host-suffix,sspai.com,direct
-host-suffix,suning.com,direct
 host-suffix,takungpao.com,direct
 host-suffix,tianyancha.com,direct
 host-suffix,tietuku.com,direct
@@ -309,9 +299,6 @@ host-suffix,acgvideo.com,direct
 host-suffix,akadns.net,direct
 host-suffix,ccgslb.com,direct
 host-suffix,ccgslb.net,direct
-host-suffix,ccgslb.com.cn,direct
-host-suffix,download.jetbrains.com.cn,direct
-host-suffix,download-cdn.jetbrains.com.cn,direct
 host-suffix,ourdvs.com,direct
 host-suffix,qiniucdn.com,direct
 host-suffix,qyerstatic.com,direct

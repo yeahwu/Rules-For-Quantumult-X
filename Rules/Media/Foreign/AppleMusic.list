@@ -10,4 +10,3 @@ host,audio-ssl.itunes.apple.com,Apple Music
 host,mvod.itunes.apple.com,Apple Music
 host,streamingaudio.itunes.apple.com,Apple Music
 # iCloud Music Library
-host-suffix,blobstore.apple.com,Apple Music

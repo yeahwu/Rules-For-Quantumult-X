@@ -347,14 +347,6 @@ host-suffix,wx.qq.com,WeChat
 host-suffix,wxs.qq.com,WeChat
 
 # Device positioning
-host-suffix,analytics.map.qq.com,WeChat
-host-suffix,apis.map.qq.com,WeChat
-host-suffix,cc.map.qq.com,WeChat
-host-suffix,indoorroad.map.qq.com,WeChat
 host-suffix,lbs.gtimg.com,WeChat
-host-suffix,lbs.map.qq.com,WeChat
-host-suffix,nlp.map.qq.com,WeChat
-host-suffix,rttgps.map.qq.com,WeChat
-host-suffix,ue.indoorloc.map.qq.com,WeChat
 host-suffix,up-hl.3g.qq.com,WeChat
 host-suffix,yun-hl.3g.qq.com,WeChat

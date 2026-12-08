@@ -6,10 +6,6 @@ host-suffix,music.163.com,NeteaseMusic
 host-suffix,music.163.net,NeteaseMusic
 
 # >> Other
-host,apm.music.163.com,NeteaseMusic
-host,apm3.music.163.com,NeteaseMusic
-host,interface.music.163.com,NeteaseMusic
-host,interface3.music.163.com,NeteaseMusic
 host-suffix,163yun.com,NeteaseMusic
 host-suffix,api.iplay.163.com,NeteaseMusic
 host-suffix,hz.netease.com,NeteaseMusic

@@ -1,7 +1,6 @@
 # Line
 host-suffix,lin.ee,LINE
 host-suffix,line.me,LINE
-host-suffix,line.naver.jp,LINE,force-remote-dns
 host-suffix,line-apps.com,LINE
 host-suffix,line-cdn.net,LINE
 host-suffix,line-scdn.net,LINE

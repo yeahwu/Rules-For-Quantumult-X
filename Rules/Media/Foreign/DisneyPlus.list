@@ -2,9 +2,6 @@
 user-agent,Disney*,DisneyPlus
 user-agent,DPlus*,DisneyPlus
 host-keyword,disneyplus,DisneyPlus
-host-suffix,cdn.registerdisney.go.com,DisneyPlus
-host-suffix,cdn.cdn.unid.go.com,DisneyPlus
-host-suffix,content-ause1-ur-discovery1.uplynk.com,DisneyPlus
 host-suffix,disco-api.com,DisneyPlus
 host-suffix,discoveryplus.com,DisneyPlus
 host-suffix,disney.my.sentry.io,DisneyPlus
@@ -14,7 +11,6 @@ host-suffix,bam.nr-data.net,DisneyPlus
 host-suffix,braze.com,DisneyPlus
 host-suffix,conviva.com,DisneyPlus
 host-suffix,cdn.optimizely.com,DisneyPlus
-host-suffix,cws.conviva.com,DisneyPlus
 host-suffix,d9.flashtalking.com,DisneyPlus
 host-suffix,disney.demdex.net,DisneyPlus
 host-suffix,disneyplus.com,DisneyPlus
@@ -36,7 +32,6 @@ host-suffix,adventuresbydisney.com,DisneyPlus
 host-suffix,babble.com,DisneyPlus
 host-suffix,babyzone.com,DisneyPlus
 host-suffix,beautyandthebeastmusical.co.uk,DisneyPlus
-host-suffix,cdn.unid.go.com,DisneyPlus
 host-suffix,dilcdn.com,DisneyPlus
 host-suffix,disney-asia.com,DisneyPlus
 host-suffix,disney-discount.com,DisneyPlus

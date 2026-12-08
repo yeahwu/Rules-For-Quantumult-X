@@ -11,9 +11,6 @@ host,adstrategy.biz.weibo.com, reject
 host-suffix, api.touch-mobile.com, reject
 
 # > Weibo Api
-host-suffix,api.weibo.cn,Weibo
-host-suffix,api.weibo.com,Weibo
-host-suffix,dns.weibo.cn,Weibo
 
 # > Weibo CDN
 host-suffix,weibocdn.com,Weibo
@@ -25,11 +22,8 @@ host,sdkapp.uve.weibo.com, direct
 
 # > Weibo Img
 host-suffix,sinajs.cn,Weibo
-host-suffix,vip.storage.weibo.com,Weibo
-host-suffix,simg.s.weibo.com,Weibo
 host-suffix,sinaimg.cn,Weibo
 host-suffix,miaozhen.com,Weibo
 host-suffix,data.kuiniuca.com,Weibo
 
 # > Weibo Live
-host-suffix,live.weibo.com,Weibo
