@@ -52,6 +52,9 @@ host-suffix,identrust.com,OpenAI
 host-suffix,workos.com,OpenAI
 host-suffix,workoscdn.com,OpenAI
 host,workos.imgix.net,OpenAI
+# 安全验证
+host-wildcard,api*.sift.com,OpenAI
+host-wildcard,api*.siftscience.com,OpenAI
 
 # > 功能开关 / 统计 / 客服 / 错误上报（两家共用）
 # Statsig（官方域名表；SDK 会在这些域名之间动态切换）
