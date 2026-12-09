@@ -77,6 +77,7 @@ host-suffix,segment.com,OpenAI
 # Datadog 浏览器监控（OpenAI 用 rum.browser-intake-datadoghq.com，Claude 用 us5 区）
 host-suffix,browser-intake-datadoghq.com,OpenAI
 host-suffix,browser-intake-us5-datadoghq.com,OpenAI
+host-suffix,us5.datadoghq.com,OpenAI
 
 # > 支付（订阅页打不开时再启用；会影响其他使用 Stripe 的网站）
 # host-suffix,stripe.com,OpenAI
