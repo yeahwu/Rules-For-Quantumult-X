@@ -22,6 +22,7 @@ HOST-SUFFIX,airstarbank.com,Bank
 # HOST-WILDCARD,api*.futunn.com,Bank
 
 # 众安银行
+HOST-SUFFIX,zabank.com,Bank
 HOST-SUFFIX,za.group,Bank
 HOST-SUFFIX,zainvest.group,Bank
 HOST-SUFFIX,crashlytics.com,Bank
