@@ -1,14 +1,21 @@
-; 客户端 UA 匹配 (含 YouTube 与 YouTube Music)
+; ==========================================================
+; Quantumult X 分流规则：YouTube & YouTube Music
+; 更新：2026-12-13
+; 提示：若同时引入 Google.list，请务必将 YouTube.list 置于 Google.list 之前
+; ==========================================================
+
+; 客户端 UA 匹配 (com.google.ios.youtube* 已同时覆盖 YouTube 与 YouTube Music)
 user-agent, com.google.ios.youtube*, YouTube
-user-agent, com.google.ios.youtubemusic*, YouTube
 user-agent, YouTube*, YouTube
 user-agent, *youtube*, YouTube
 
-; 核心视频流与高频接口 (置顶优先命中，提升匹配效率)
+; 核心视频流、防爬校验与高频接口 (置顶优先命中，确保与视频流同一出口 IP)
 host-suffix, googlevideo.com, YouTube
 host-suffix, youtube.com, YouTube
 host-suffix, ytimg.com, YouTube
-host-suffix, youtubei.googleapis.com, YouTube
+host, youtubei.googleapis.com, YouTube
+host, jnn-pa.googleapis.com, YouTube
+host, youtubeembeddedplayer.googleapis.com, YouTube
 host-suffix, youtu.be, YouTube
 host-suffix, ggpht.com, YouTube
 host-suffix, ggpht.cn, YouTube
@@ -25,6 +32,8 @@ host-suffix, youtubegaming.com, YouTube
 host-suffix, youtubekids.com, YouTube
 host-suffix, youtubemobilesupport.com, YouTube
 host-suffix, wide-youtube.l.google.com, YouTube
+host-suffix, ytimg.l.google.com, YouTube
+host-suffix, video-stats.l.google.com, YouTube
 host-keyword, youtube, YouTube
 
 ; YouTube 专属流媒体 IP 段兜底 (带 no-resolve 防止本地 DNS 抢答拖慢速度)

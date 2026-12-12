@@ -1,11 +1,11 @@
 # ==========================================================
-# Quantumult X 分流规则：Spotify
-# 更新：2026-12-08
+# Quantumult X 分流规则：Spotify (含播客音频流)
+# 更新：2026-12-13
 # 请注意，导入此规则将自动创建名为 [Spotify] 的策略组
 # ==========================================================
 
-# > 直连修复（必须置于 spotify.com 主后缀上方才生效）
-host-suffix,ap.spotify.com,DIRECT
+# > 直连修复（必须置于 spotify.com 主后缀上方；若订阅开启了 force-policy 则会被覆盖）
+host-suffix,ap.spotify.com,direct
 
 user-agent,Spotify*,Spotify
 
@@ -18,6 +18,11 @@ host-suffix,spotify.link,Spotify
 host-suffix,spotify.app.link,Spotify
 host-suffix,spotifycdn.com,Spotify
 host-suffix,spotifycdn.net,Spotify
+
+# > Spotify 播客音频与封面分发 (Anchor / Megaphone)
+host-suffix,anchor.fm,Spotify
+host-suffix,megaphone.fm,Spotify
+host,d3t3ozftmdmh3i.cloudfront.net,Spotify
 
 # > 音频流 CDN 与周边域名
 host,audio4-ak-spotify-com.akamaized.net,Spotify

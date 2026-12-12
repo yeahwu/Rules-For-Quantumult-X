@@ -1,6 +1,6 @@
 # ==========================================================
 # Quantumult X 分流规则：Netflix
-# 更新：2026-12-08
+# 更新：2026-12-13
 # 请注意，导入此规则将自动创建名为 [Netflix] 的策略组
 # ==========================================================
 
@@ -11,7 +11,9 @@ host-suffix,netflix.com,Netflix
 host-suffix,netflix.net,Netflix
 host-suffix,netflix.ca,Netflix
 host-suffix,netflix.com.au,Netflix
+host-suffix,netflix.shop,Netflix
 host-suffix,netflix.com.edgesuite.net,Netflix
+host-suffix,nflx.it,Netflix
 host-suffix,nflxext.com,Netflix
 host-suffix,nflximg.com,Netflix
 host-suffix,nflximg.net,Netflix
@@ -58,3 +60,4 @@ ip6-cidr,2620:10c:7000::/44,Netflix,no-resolve
 ip6-cidr,2a00:86c0::/32,Netflix,no-resolve
 ip-asn,2906,Netflix,no-resolve
 ip-asn,40027,Netflix,no-resolve
+ip-asn,55095,Netflix,no-resolve

@@ -1,4 +1,7 @@
-# Ads in Video apps
+# ==========================================================
+# Quantumult X 分流规则：应用与网页广告拦截 (AdReject)
+# 更新：2026-12-13
+# ==========================================================
 
 # > iqiyi & pps
 host-suffix,a.ckm.iqiyi.com,reject
@@ -7,7 +10,6 @@ host-suffix,afp.iqiyi.com,reject
 host-suffix,api.cupid.qiyi.com,reject
 host-suffix,c.uaa.iqiyi.com,reject
 host-suffix,cloudpush.iqiyi.com,reject
-host-suffix,cm.passport.iqiyi.com,reject
 host-suffix,cupid.iqiyi.com,reject
 host-suffix,emoticon.sns.iqiyi.com,reject
 host-suffix,game.pps.tv,reject
@@ -16,23 +18,18 @@ host-suffix,ifacelog.iqiyi.com,reject
 host-suffix,mbdlog.iqiyi.com,reject
 host-suffix,msg.71.am,reject
 host-suffix,msg.qy.net,reject
-host-suffix,msg.iqiyi.com,reject
 host-suffix,msg.video.qiyi.com,reject
 host-suffix,msg2.video.qiyi.com,reject
 host-suffix,msga.71.am,reject
 host-suffix,nl.rcd.iqiyi.com,reject
-host-suffix,notice.iqiyi.com,reject
-host-suffix,paopao.iqiyi.com,reject
 host-suffix,policy.video.iqiyi.com,reject
 host-suffix,static.g.iqiyi.com,reject
 host-suffix,static.g.ppstream.com,reject
-host-suffix,store.iqiyi.com,reject
 host-suffix,tracker.sns.iqiyi.com,reject
-host-suffix,yuedu.iqiyi.com,reject
-IP-CIDR,101.227.97.240/32,reject
-IP-CIDR,101.227.200.11/32,reject
-IP-CIDR,101.227.200.28/32,reject
-IP-CIDR,124.192.153.42/32,reject
+ip-cidr,101.227.97.240/32,reject,no-resolve
+ip-cidr,101.227.200.11/32,reject,no-resolve
+ip-cidr,101.227.200.28/32,reject,no-resolve
+ip-cidr,124.192.153.42/32,reject,no-resolve
 
 # > Youku & Tudou
 host-suffix,actives.youku.com,reject
@@ -77,20 +74,20 @@ host-suffix,val.api.youku.com,reject
 host-suffix,wan.youku.com,reject
 host-suffix,ykatr.youku.com,reject
 host-suffix,ykrec.youku.com,reject
-IP-CIDR,117.177.248.17/32,reject
-IP-CIDR,117.177.248.41/32,reject
-IP-CIDR,223.87.176.139/32,reject
-IP-CIDR,223.87.176.176/32,reject
-IP-CIDR,223.87.177.180/32,reject
-IP-CIDR,223.87.177.182/32,reject
-IP-CIDR,223.87.177.184/32,reject
-IP-CIDR,223.87.177.43/32,reject
-IP-CIDR,223.87.177.47/32,reject
-IP-CIDR,223.87.177.80/32,reject
-IP-CIDR,223.87.182.101/32,reject
-IP-CIDR,223.87.182.102/32,reject
-IP-CIDR,223.87.182.11/32,reject
-IP-CIDR,223.87.182.52/32,reject
+ip-cidr,117.177.248.17/32,reject,no-resolve
+ip-cidr,117.177.248.41/32,reject,no-resolve
+ip-cidr,223.87.176.139/32,reject,no-resolve
+ip-cidr,223.87.176.176/32,reject,no-resolve
+ip-cidr,223.87.177.180/32,reject,no-resolve
+ip-cidr,223.87.177.182/32,reject,no-resolve
+ip-cidr,223.87.177.184/32,reject,no-resolve
+ip-cidr,223.87.177.43/32,reject,no-resolve
+ip-cidr,223.87.177.47/32,reject,no-resolve
+ip-cidr,223.87.177.80/32,reject,no-resolve
+ip-cidr,223.87.182.101/32,reject,no-resolve
+ip-cidr,223.87.182.102/32,reject,no-resolve
+ip-cidr,223.87.182.11/32,reject,no-resolve
+ip-cidr,223.87.182.52/32,reject,no-resolve
 
 # > MGTV
 host-suffix,ads-api.videojj.com,reject
@@ -132,13 +129,8 @@ host-suffix,webp2p.letv.com,reject
 host-suffix,zamplus.com,reject
 
 # > Youtube
-host-suffix,azabu-u.ac.jp,reject
-host-suffix,couchcoaster.jp,reject
 host-suffix,delivery.dmkt-sp.jp,reject
 host-suffix,ehg-youtube.hitbox.com,reject
-host-suffix,m-78.jp,reject
-host-suffix,nichibenren.or.jp,reject
-host-suffix,nicorette.co.kr,reject
 
 # > Sohu
 host-suffix,adnet.sohu.com,reject
@@ -310,12 +302,10 @@ host-suffix,170yy.com,reject
 host-suffix,175bar.com,reject
 host-suffix,176um.com,reject
 host-suffix,178gg.com,reject
-host-suffix,17gouwuba.com,reject
 host-suffix,17leyi.com,reject
 host-suffix,17un.co,reject
 host-suffix,17un.com,reject
 host-suffix,17zhaole.com,reject
-host-suffix,189zj.cn,reject
 host-suffix,18av.mm-cg.co,reject
 host-suffix,18dusun.com,reject
 host-suffix,18tzx.com,reject
@@ -369,7 +359,6 @@ host-suffix,256ppp.com,reject
 host-suffix,268mob.cn,reject
 host-suffix,272829.cc,reject
 host-suffix,272xb.com,reject
-host-suffix,285680.com,reject
 host-suffix,28acglz.com,reject
 host-suffix,2a.com.cn,reject
 host-suffix,2cnt.net,reject
@@ -406,7 +395,6 @@ host-suffix,365bibi.com,reject
 host-suffix,365safego.com,reject
 host-suffix,366safego.com,reject
 host-suffix,36pn.com,reject
-host-suffix,3721zh.com,reject
 host-suffix,376zf.com,reject
 host-suffix,37cs.com,reject
 host-suffix,37mnm.com,reject
@@ -434,13 +422,11 @@ host-suffix,3qmh.com,reject
 host-suffix,3rd.t.sohu.com,reject
 host-suffix,3wz6z.bchuangpi.cn,reject
 host-suffix,3ygww.com,reject
-host-suffix,4009997658.com,reject
 host-suffix,404.safedog.cn,reject
 host-suffix,4207008.com,reject
 host-suffix,4242jj.com,reject
 host-suffix,4242lll.com,reject
 host-suffix,4242uuu.com,reject
-host-suffix,4336wang.cn,reject
 host-suffix,456juhd.com,reject
 host-suffix,46sg.com,reject
 host-suffix,49wanwan.com,reject
@@ -459,13 +445,11 @@ host-suffix,518.sdinfo.net,reject
 host-suffix,5188yy.com,reject
 host-suffix,519397.com,reject
 host-suffix,51ads.com,reject
-host-suffix,51chumoping.com,reject
 host-suffix,51dql.com,reject
 host-suffix,51gxqm.com,reject
 host-suffix,51jumintong.com,reject
 host-suffix,51la.net,reject
 host-suffix,51link.com,reject
-host-suffix,51mld.cn,reject
 host-suffix,51network.com,reject
 host-suffix,51vipedu.com,reject
 host-suffix,51weidashi.com,reject
@@ -496,8 +480,6 @@ host-suffix,5814889.com,reject
 host-suffix,5857.com,reject
 host-suffix,588yw.com,reject
 host-suffix,58lm.vip,reject
-host-suffix,58mingri.cn,reject
-host-suffix,58mingtian.cn,reject
 host-suffix,592man.com,reject
 host-suffix,5dg.me,reject
 host-suffix,5dian.org,reject
@@ -530,7 +512,6 @@ host-suffix,6a4cc.luvbq.com,reject
 host-suffix,6a4cc.luvbr.com,reject
 host-suffix,6a4cc.luytr.com,reject
 host-suffix,6boou.voluumtrk.com,reject
-host-suffix,6d63d3.com,reject
 host-suffix,6dad.com,reject
 host-suffix,6dvip.com,reject
 host-suffix,6huu.com,reject
@@ -563,7 +544,6 @@ host-suffix,7891655.cn,reject
 host-suffix,7car.com.cn,reject
 host-suffix,7clink.com,reject
 host-suffix,7dah8.com,reject
-host-suffix,7gg.cc,reject
 host-suffix,7jiajiao.com,reject
 host-suffix,7mad.7m.cn,reject
 host-suffix,7pk.com,reject
@@ -618,7 +598,6 @@ host-suffix,915.com,reject
 host-suffix,91ad.bestvogue.com,reject
 host-suffix,91adv.com,reject
 host-suffix,91hui.com,reject
-host-suffix,91veg.com,reject
 host-suffix,91xry.com,reject
 host-suffix,91ysa.com,reject
 host-suffix,91zgm.com,reject
@@ -641,7 +620,6 @@ host-suffix,9ads.net,reject
 host-suffix,9dtiny.cn,reject
 host-suffix,9kff.com,reject
 host-suffix,9pkw.com,reject
-host-suffix,9s6q.cn,reject
 host-suffix,9tn.cc,reject
 host-suffix,9wushuo.com,reject
 host-suffix,a.198banjia.com,reject
@@ -700,7 +678,6 @@ host-suffix,a.tuuituii2999.com,reject
 host-suffix,a.ucoz.net,reject
 host-suffix,a.union.mi.com,reject
 host-suffix,a.visualrevenue.com,reject
-host-suffix,a.vlion.cn,reject
 host-suffix,a.waczt.cn,reject
 host-suffix,a.wlfnb.com,reject
 host-suffix,a.xinwenge.net,reject
@@ -749,7 +726,6 @@ host-suffix,aafanke.cc,reject
 host-suffix,ab.hysdknb.com,reject
 host-suffix,ab.meishiba.com.cn,reject
 host-suffix,ab.sc115.com,reject
-host-suffix,abbyychina.com,reject
 host-suffix,abc.dooccn.com,reject
 host-suffix,abc.douguo.com,reject
 host-suffix,abc.eastlady.cn,reject
@@ -1114,7 +1090,6 @@ host-suffix,ads2.msn.com,reject
 host-suffix,ads2.opensubtitles.org,reject
 host-suffix,ads8.com,reject
 host-suffix,ads80.com,reject
-host-suffix,adsame.com,reject
 host-suffix,adsapi.manhuaren.com,reject
 host-suffix,adsatt.abcnews.starwave.com,reject
 host-suffix,adsatt.disney.starwave.com,reject
@@ -1244,7 +1219,6 @@ host-suffix,afp.m1905.com,reject
 host-suffix,afp.wasu.cn,reject
 host-suffix,afp.zol-img.com.cn,reject
 host-suffix,afpcreative.wasu.cn,reject
-host-suffix,afpimages.eastday,reject
 host-suffix,afpimages.eastday.com,reject
 host-suffix,afpmm.alicdn.com,reject
 host-suffix,ag.nukefans.net,reject
@@ -1257,8 +1231,6 @@ host-suffix,ahhuazhen.com,reject
 host-suffix,ahyau.com,reject
 host-suffix,ahyuns.com,reject
 host-suffix,ai.bioon.com,reject
-host-suffix,ai.m.taobao.com,reject
-host-suffix,ai.taobao.com,reject
 host-suffix,ai.yimg.jp,reject
 host-suffix,aibangzs.com,reject
 host-suffix,aiclk.com,reject
@@ -1283,7 +1255,6 @@ host-suffix,ajnad.aljazeera.net,reject
 host-suffix,ajuhd.com,reject
 host-suffix,ak.sascdn.com,reject
 host-suffix,akrwi.cn,reject
-host-suffix,akuai.top,reject
 host-suffix,akxsrsdbursfpx.bid,reject
 host-suffix,alipay.dajiadou6.com,reject
 host-suffix,aliqqjd.cn,reject
@@ -1307,7 +1278,6 @@ host-suffix,am.zdnet.com.cn,reject
 host-suffix,am15.net,reject
 host-suffix,amazingmagics.com,reject
 host-suffix,amazon-adsystem.com,reject
-host-suffix,amdc.m.taobao.com,reject
 host-suffix,amfi.gou.sogou.com,reject
 host-suffix,amiok.org,reject
 host-suffix,ams.fx678.com,reject
@@ -1486,7 +1456,6 @@ host-suffix,atdmt.com,reject
 host-suffix,atiws.aipai.com,reject
 host-suffix,atm.sina.com,reject
 host-suffix,atomicblast.lol,reject
-host-suffix,atplay.cn,reject
 host-suffix,att.stargame.com,reject
 host-suffix,attach.s8bbs.com,reject
 host-suffix,audience.network,reject
@@ -1549,7 +1518,6 @@ host-suffix,baidu.jz5u.net,reject
 host-suffix,baiduace.com,reject
 host-suffix,baidujs.cnys.com,reject
 host-suffix,baidulao.com,reject
-host-suffix,baidustatic.com,reject
 host-suffix,baidut.github.io,reject
 host-suffix,baidutv.baidu.com,reject
 host-suffix,baidu-union-js.xiachufang.com,reject
@@ -1559,7 +1527,6 @@ host-suffix,baiduzhidahao.cc,reject
 host-suffix,baifen.music.baidu.com,reject
 host-suffix,baifendian.com,reject
 host-suffix,baigm.com,reject
-host-suffix,baiwanchuangyi.com,reject
 host-suffix,bam.nr-data.net,reject
 host-suffix,banlv.baidu.com,reject
 host-suffix,banmamedia.com,reject
@@ -1582,7 +1549,6 @@ host-suffix,banners.playocio.com,reject
 host-suffix,bannershotlink.perfectgonzo.com,reject
 host-suffix,baoyatu.cc,reject
 host-suffix,bar.baidu.com,reject
-host-suffix,bartender.cc,reject
 host-suffix,base.filedot.xyz,reject
 host-suffix,bat.bing.com,reject
 host-suffix,bax.xiawu.com,reject
@@ -1667,25 +1633,19 @@ host-suffix,beap-bc.yahoo.com,reject
 host-suffix,bebelait.com,reject
 host-suffix,becode.qiushibaike.com,reject
 host-suffix,beeho.site,reject
-host-suffix,beerto.cn,reject
 host-suffix,beha.ksmobile.com,reject
 host-suffix,behe.com,reject
-host-suffix,beilamusi.com,reject
 host-suffix,beintoo.com,reject
-host-suffix,benshiw.net,reject
 host-suffix,bepolite.eu,reject
 host-suffix,bes-progfree.com,reject
 host-suffix,bet36500050.com,reject
 host-suffix,betsonsport.ru,reject
-host-suffix,betterzip.net,reject
 host-suffix,bewaycare.com,reject
-host-suffix,beyondcompare.cc,reject
 host-suffix,bfdcdn.com,reject
 host-suffix,bglog.bitauto.com,reject
 host-suffix,bgrndi.com,reject
 host-suffix,bh.contextweb.com,reject
 host-suffix,bhjac.azvub.cn,reject
-host-suffix,bianxianmao.com,reject
 host-suffix,biddingos.com,reject
 host-suffix,biddingx.com,reject
 host-suffix,bidvertiser.com,reject
@@ -1693,7 +1653,6 @@ host-suffix,bigbos.top,reject
 host-suffix,bigboy.eurogamer.net,reject
 host-suffix,billionfocus.com,reject
 host-suffix,binaryage-leechgate.herokuapp.com,reject
-host-suffix,bingdianhuanyuan.cn,reject
 host-suffix,bingyinq.com,reject
 host-suffix,biq.keefung-zs.com,reject
 host-suffix,bitsumactivationserver.com,reject
@@ -1702,7 +1661,6 @@ host-suffix,bixia.fymm.cn,reject
 host-suffix,biyibia.com,reject
 host-suffix,biz.gexing.com,reject
 host-suffix,biz.live.xunlei.com,reject
-host-suffix,biz.weibo.com,reject
 host-suffix,biz37.net,reject
 host-suffix,bizanti.youwatch.org,reject
 host-suffix,bj14.9669.cn,reject
@@ -1744,7 +1702,6 @@ host-suffix,breeze.olclient.baofeng.com,reject
 host-suffix,breezily168.com,reject
 host-suffix,brizads.com,reject
 host-suffix,bro.flyme.cn,reject
-host-suffix,bryonypie.com,reject
 host-suffix,bs.5442.com,reject
 host-suffix,bs14.9669.cn,reject
 host-suffix,bsdev.cn,reject
@@ -1991,7 +1948,6 @@ host-suffix,chartbeat.com,reject
 host-suffix,chartboost.com,reject
 host-suffix,chebse.com,reject
 host-suffix,chemdraw.com,reject
-host-suffix,chemdraw.com.cn,reject
 host-suffix,chengadx.com,reject
 host-suffix,chenggao.cn,reject
 host-suffix,chengzhao95511.com,reject
@@ -2012,12 +1968,9 @@ host-suffix,ci.csefaazc.net,reject
 host-suffix,ciajingman.com,reject
 host-suffix,cilidaquan.pw,reject
 host-suffix,cindy17club.com,reject
-host-suffix,cishantao.com,reject
 host-suffix,ciyitan.com,reject
 host-suffix,cj.qidian.com,reject
 host-suffix,cjhq.baidu.com,reject
-host-suffix,cjmakeding.com,reject
-host-suffix,cjmkt.com,reject
 host-suffix,cjmooter.xcache.kinxcdn.com,reject
 host-suffix,cjroq.bealge.sogou.com,reject
 host-suffix,cl.he9630.com,reject
@@ -2102,7 +2055,6 @@ host-suffix,code1fa.m.shushu8.com,reject
 host-suffix,code222.com,reject
 host-suffix,code668.com,reject
 host-suffix,codenow.cn,reject
-host-suffix,codesoftchina.com,reject
 host-suffix,coinblind.com,reject
 host-suffix,coinerra.com,reject
 host-suffix,coin-have.com,reject
@@ -2126,7 +2078,6 @@ host-suffix,config.baofeng.net,reject
 host-suffix,config.ioam.de,reject
 host-suffix,config.kuyun.com,reject
 host-suffix,config.push.sogou.com,reject
-host-suffix,config.unityads.unity3d.com,reject
 host-suffix,config2.mparticle.com,reject
 host-suffix,connect.summit.co.uk,reject
 host-suffix,content.livesportmedia.eu,reject
@@ -2146,7 +2097,6 @@ host-suffix,coop.pop.baofeng.com,reject
 host-suffix,cootek-dialer-download.oss-cn-hangzhou.aliyuncs.com,reject
 host-suffix,cootek-file.cdn.cootekservice.com,reject
 host-suffix,cop.my,reject
-host-suffix,coreldrawchina.com,reject
 host-suffix,coremetrics.com,reject
 host-suffix,coro.benbaisteel.com,reject
 host-suffix,corocksi.com,reject
@@ -2191,7 +2141,6 @@ host-suffix,cpro1.edushi.com,reject
 host-suffix,cpro2.baidu.com,reject
 host-suffix,cps.360buy.com,reject
 host-suffix,cpu-admin.baidu.com,reject
-host-suffix,cpv.channelray,reject
 host-suffix,cpv.ty229.com,reject
 host-suffix,cpv6.com,reject
 host-suffix,cpva.cc,reject
@@ -2207,7 +2156,6 @@ host-suffix,cr.m.liebao.cn,reject
 host-suffix,crashes.mo.wps.cn,reject
 host-suffix,crasheye.cn,reject
 host-suffix,crashlytics.163.com,reject
-host-suffix,crashlytics.com,reject
 host-suffix,crdrjs.info,reject
 host-suffix,cre.dp.sina.cn,reject
 host-suffix,cre.mix.sina.com.cn,reject
@@ -2227,7 +2175,6 @@ host-suffix,crl.microsoft.com,reject
 host-suffix,crm-eve.b2b.alibaba-inc.com,reject
 host-suffix,cr-nielsen.com,reject
 host-suffix,crosschannel.com,reject
-host-suffix,crossoverchina.com,reject
 host-suffix,cr-p16.ladsp.com,reject
 host-suffix,crs.baidu.com,reject
 host-suffix,crwdcntrl.net,reject
@@ -2238,13 +2185,11 @@ host-suffix,csi.gstatic.com,reject
 host-suffix,csqiulong.com,reject
 host-suffix,cstoa.com,reject
 host-suffix,csxjys.com,reject
-host-suffix,cszlks.com,reject
 host-suffix,ct.210189.com,reject
 host-suffix,ct.niu.xunlei.com,reject
 host-suffix,cti.w55c.net,reject
 host-suffix,ctrmi.com,reject
 host-suffix,ctsywy.com,reject
-host-suffix,cudaojia.com,reject
 host-suffix,current.sina.com.cn,reject
 host-suffix,customad.cnn.com,reject
 host-suffix,customer-security.online,reject
@@ -2289,22 +2234,18 @@ host-suffix,d.union.ijinshan.com,reject
 host-suffix,d.xinshipu.com,reject
 host-suffix,d.yjbys.com,reject
 host-suffix,d0.sina.com.cn,reject
-host-suffix,d0.sinaimg.cn,reject
 host-suffix,d0.xcar.com.cn,reject
 host-suffix,d00.sina.com.cn,reject
 host-suffix,d1.showself.com,reject
 host-suffix,d1.sina.com.cn,reject
-host-suffix,d1.sinaimg.cn,reject
 host-suffix,d1ad.com,reject
 host-suffix,d1grtyyel8f1mh.cloudfront.net,reject
 host-suffix,d1zgderxoe1a.cloudfront.net,reject
 host-suffix,d2.sina.com.cn,reject
-host-suffix,d2.sinaimg.cn,reject
 host-suffix,d2.yiche.com,reject
 host-suffix,d29qt51jeyi6xb.cloudfront.net,reject
 host-suffix,d2qkpebv23oowx.cloudfront.net,reject
 host-suffix,d3.sina.com.cn,reject
-host-suffix,d3.sinaimg.cn,reject
 host-suffix,d31qbv1cthcecs.cloudfront.net,reject
 host-suffix,d36eyd5j1kt1m6.cloudfront.net,reject
 host-suffix,d3g.qq.com,reject
@@ -2315,12 +2256,9 @@ host-suffix,d520m.gzcl999.cn,reject
 host-suffix,d5nxst8fruw4z.cloudfront.net,reject
 host-suffix,d5p.de17a.com,reject
 host-suffix,d6.sina.com.cn,reject
-host-suffix,d6.sinaimg.cn,reject
 host-suffix,d7.sina.com.cn,reject
-host-suffix,d7.sinaimg.cn,reject
 host-suffix,d77777777.com,reject
 host-suffix,d8.sina.com.cn,reject
-host-suffix,d8.sinaimg.cn,reject
 host-suffix,d8360.com,reject
 host-suffix,d8885.com,reject
 host-suffix,d9.sina.com.cn,reject
@@ -2329,7 +2267,6 @@ host-suffix,dadjia.com,reject
 host-suffix,dads.new.digg.com,reject
 host-suffix,dafahao.com,reject
 host-suffix,dafahao.org,reject
-host-suffix,dafapromo.com,reject
 host-suffix,dahanedu.com,reject
 host-suffix,dailydeals.amarillo.com,reject
 host-suffix,dailydeals.augustachronicle.com,reject
@@ -2347,7 +2284,6 @@ host-suffix,daima.ijq.tv,reject
 host-suffix,daima.youbian.com,reject
 host-suffix,daima123.cc,reject
 host-suffix,dairuqi.com,reject
-host-suffix,daitdai.com,reject
 host-suffix,dajean.com,reject
 host-suffix,dajiyuan.com,reject
 host-suffix,dajiyuan.org,reject
@@ -2456,7 +2392,6 @@ host-suffix,dip.zgydjr.com,reject
 host-suffix,dipan.com,reject
 host-suffix,directrev.com,reject
 host-suffix,dis.crieto.com,reject
-host-suffix,discuz.gtimg.cn,reject
 host-suffix,display.360totalsecurity.com,reject
 host-suffix,display.ad.daum.net,reject
 host-suffix,display.adhudong.com,reject
@@ -2596,7 +2531,6 @@ host-suffix,drvmy.ats68.cn,reject
 host-suffix,drxrc.com,reject
 host-suffix,ds.jlbksy.com,reject
 host-suffix,dsadas.hydp188.com,reject
-host-suffix,dsaeerf.com,reject
 host-suffix,dshrx.com,reject
 host-suffix,dsjsee.dqgpb.com,reject
 host-suffix,dsp.adfarm1.adition.com,reject
@@ -2617,14 +2551,12 @@ host-suffix,duanat.com,reject
 host-suffix,duapp.com,reject
 host-suffix,duapps.com,reject
 host-suffix,dugbvb.com,reject
-host-suffix,dugesheying.com,reject
 host-suffix,duiwai.baidu.com,reject
 host-suffix,dumedia.ru,reject
 host-suffix,duoyidd.com,reject
 host-suffix,dushimj.com,reject
 host-suffix,duusuu.com,reject
 host-suffix,duyihu.net,reject
-host-suffix,dv8c1t.cn,reject
 host-suffix,dvb.pandora.xiaomi.com,reject
 host-suffix,dvr8.com,reject
 host-suffix,dvs.china.com,reject
@@ -2873,7 +2805,6 @@ host-suffix,ea778a21c7.com,reject
 host-suffix,eacash.streamplay.to,reject
 host-suffix,eap.big5.enorth.com.cn,reject
 host-suffix,eap.enorth.com.cn,reject
-host-suffix,easyrecoverychina.com,reject
 host-suffix,ebook.res.meizu.com,reject
 host-suffix,ebp.renren.com,reject
 host-suffix,eclick.120ask.com,reject
@@ -2890,7 +2821,6 @@ host-suffix,eddong.com,reject
 host-suffix,edesf.xyzxmark.cn,reject
 host-suffix,edge.sharethis.com,reject
 host-suffix,edigitalsurvey.com,reject
-host-suffix,ediuschina.com,reject
 host-suffix,edncui.net,reject
 host-suffix,eduancm.com,reject
 host-suffix,eduzzjy.com,reject
@@ -2910,7 +2840,6 @@ host-suffix,ekeide.com,reject
 host-suffix,eland.doublemax.net,reject
 host-suffix,em.baidu.com,reject
 host-suffix,emarbox.com,reject
-host-suffix,engine.lvehaisen.com,reject
 host-suffix,ent1.12584.cn,reject
 host-suffix,entry.baidu.com,reject
 host-suffix,e-p4p.163.com,reject
@@ -2919,7 +2848,6 @@ host-suffix,epochtimes.org,reject
 host-suffix,epochweekly.com,reject
 host-suffix,epowernetworktrackerimages.s3.amazonaws.com,reject
 host-suffix,er.dlhygj.com,reject
-host-suffix,erdoscs.com,reject
 host-suffix,erebor.douban.com,reject
 host-suffix,ereg.adobe.com,reject
 host-suffix,ers.baidu.com,reject
@@ -2931,7 +2859,6 @@ host-suffix,esrpxyahzna.bid,reject
 host-suffix,eteun.cn,reject
 host-suffix,ethod.gzgmjcx.com,reject
 host-suffix,etl.xlmc.sec.miui.com,reject
-host-suffix,eum-appdynamics.com,reject
 host-suffix,euwidget.imshopping.com,reject
 host-suffix,eva.ucas.com,reject
 host-suffix,evefashion.cn,reject
@@ -2994,7 +2921,6 @@ host-suffix,fancyapi.com,reject
 host-suffix,fanqianbb.com,reject
 host-suffix,fans.bestvogue.com,reject
 host-suffix,fansi365.com,reject
-host-suffix,fan-yong.com,reject
 host-suffix,fastable.com,reject
 host-suffix,fastapi.net,reject
 host-suffix,fastcache.com.cn,reject
@@ -3020,7 +2946,6 @@ host-suffix,feeds.videosz.com,reject
 host-suffix,fei232.bhzje7ua9.com,reject
 host-suffix,feidalu.com,reject
 host-suffix,feifish66.com,reject
-host-suffix,feih.com.cn,reject
 host-suffix,feitianma.com,reject
 host-suffix,feixin2.com,reject
 host-suffix,fembsflungod.com,reject
@@ -3050,13 +2975,10 @@ host-suffix,findnsave.idahostatesman.com,reject
 host-suffix,finead.cn,reject
 host-suffix,firefang.cn,reject
 host-suffix,fjkst.com,reject
-host-suffix,fjlqqc.com,reject
 host-suffix,fjmeyer.com,reject
-host-suffix,fkku194.com,reject
 host-suffix,flash.2144.com,reject
 host-suffix,flashtalking.com,reject
 host-suffix,flowcodeapp.com,reject
-host-suffix,flstudiochina.com,reject
 host-suffix,flurry.cachefly.net,reject
 host-suffix,flurry.com,reject
 host-suffix,flux.faloo.com,reject
@@ -3066,7 +2988,6 @@ host-suffix,fmgoal.com,reject
 host-suffix,fnkjj.com,reject
 host-suffix,focuscat.com,reject
 host-suffix,focusprolight.com,reject
-host-suffix,formysql.com,reject
 host-suffix,fota4.adups.cn,reject
 host-suffix,fotao9.com,reject
 host-suffix,founseezb.cn,reject
@@ -3082,7 +3003,6 @@ host-suffix,frame.enet.com.cn,reject
 host-suffix,fraudmetrix.cn,reject
 host-suffix,frdhq.cn,reject
 host-suffix,free.aol.com,reject
-host-suffix,freedrive.cn,reject
 host-suffix,freexxxvideoclip.aebn.net,reject
 host-suffix,fs.uc.nearme.com.cn,reject
 host-suffix,fsjsp.com,reject
@@ -3156,7 +3076,6 @@ host-suffix,game.res.meizu.com,reject
 host-suffix,game.rising.cn,reject
 host-suffix,game.subway.uu.cc,reject
 host-suffix,game.weibo.cn,reject
-host-suffix,game.weibo.com,reject
 host-suffix,gamead.swjoy.com,reject
 host-suffix,gameads.digyourowngrave.com,reject
 host-suffix,gamebox.kugou.com,reject
@@ -3169,7 +3088,6 @@ host-suffix,gateways.s3.amazonaws.com,reject
 host-suffix,gb.corp.163.com,reject
 host-suffix,gc.keefung-zs.com,reject
 host-suffix,gcapi.sy.kugou.com,reject
-host-suffix,gclick.cn,reject
 host-suffix,gcs1.cn,reject
 host-suffix,gd.cnhange.cn,reject
 host-suffix,gd.jqgc.com,reject
@@ -3269,7 +3187,6 @@ host-suffix,go.util.zlibs.com,reject
 host-suffix,godloveme.cn,reject
 host-suffix,go-mpulse.net,reject
 host-suffix,googleadsserving.cn,reject
-host-suffix,googlecommerce.com,reject
 host-suffix,googlesyndication.com,reject
 host-suffix,goolpter.com,reject
 host-suffix,gopig.io,reject
@@ -3278,8 +3195,6 @@ host-suffix,gosquared.com,reject
 host-suffix,goto.sogou.com,reject
 host-suffix,goto.www.iciba.com,reject
 host-suffix,gotourl.xyz,reject
-host-suffix,goufanli100.com,reject
-host-suffix,gouwubang.com,reject
 host-suffix,gouzhibao.cn,reject
 host-suffix,govgift.com,reject
 host-suffix,govids.net,reject
@@ -3313,7 +3228,6 @@ host-suffix,guess.h.qhimg.com,reject
 host-suffix,guestworld.tripod.lycos.com,reject
 host-suffix,gugulonger.cn,reject
 host-suffix,guidashu.com,reject
-host-suffix,guitarpro.cc,reject
 host-suffix,guohead.com,reject
 host-suffix,guomob.com,reject
 host-suffix,guoshennet.com,reject
@@ -3364,7 +3278,6 @@ host-suffix,hao934.com,reject
 host-suffix,haoghost.com,reject
 host-suffix,haohaowan8.com,reject
 host-suffix,haolew.com,reject
-host-suffix,haoshengtoys.com,reject
 host-suffix,haostat.qihoo.com,reject
 host-suffix,hapic1.jhkxwl.com,reject
 host-suffix,hascosafety.com,reject
@@ -3476,7 +3389,6 @@ host-suffix,hubojd.com,reject
 host-suffix,huichuan.sm.cn,reject
 host-suffix,huimee.net,reject
 host-suffix,huishenghuiying.com,reject
-host-suffix,huishenghuiying.com.cn,reject
 host-suffix,humanding.com,reject
 host-suffix,hunpingou.com,reject
 host-suffix,huodonghezi.com,reject
@@ -3492,7 +3404,6 @@ host-suffix,hxyx360.com,reject
 host-suffix,hyfh.benbaisteel.com,reject
 host-suffix,hyfyuan.com,reject
 host-suffix,hyperpromote.com,reject
-host-suffix,hypersnap.net,reject
 host-suffix,hys4.com,reject
 host-suffix,hystq.com,reject
 host-suffix,hytgj.com,reject
@@ -3534,12 +3445,10 @@ host-suffix,ibanners.empoweredcomms.com.au,reject
 host-suffix,ic.wps.cn,reject
 host-suffix,icast.cn,reject
 host-suffix,icdxc.com,reject
-host-suffix,ichaosheng.com,reject
 host-suffix,icn.southmoney.com,reject
 host-suffix,ico.58pic.com,reject
 host-suffix,icon.cnmo.com,reject
 host-suffix,icons.mydrivers.com,reject
-host-suffix,iconworkshop.cn,reject
 host-suffix,id528.com,reject
 host-suffix,ida.cnool.net,reject
 host-suffix,idasai.com,reject
@@ -3658,7 +3567,6 @@ host-suffix,imgc.cymzc.com,reject
 host-suffix,img-dsp.oss-cn-beijing.aliyuncs.com,reject
 host-suffix,imgp.cymzc.com,reject
 host-suffix,imgsreview.dftoutiao.com,reject
-host-suffix,imindmap.cc,reject
 host-suffix,immob.cn,reject
 host-suffix,imneinei.com,reject
 host-suffix,i-mobile.co.jp,reject
@@ -3738,7 +3646,6 @@ host-suffix,irpmt.mail.163.com,reject
 host-suffix,irs01.com,reject
 host-suffix,irs01.net,reject
 host-suffix,irs09.com,reject
-host-suffix,ishop789.com,reject
 host-suffix,ishowbg.com,reject
 host-suffix,istreamsche.com,reject
 host-suffix,itaoxiaoshuo.com,reject
@@ -3805,7 +3712,6 @@ host-suffix,jdb.jiudingcapital.cn,reject
 host-suffix,jdb.jiudingcapital.com,reject
 host-suffix,jddaw.com,reject
 host-suffix,jdg.bjygfd.com,reject
-host-suffix,jdkic.com,reject
 host-suffix,jdlcg.cn,reject
 host-suffix,jdlhg.com,reject
 host-suffix,jdw.zjuwjdc.com,reject
@@ -3842,7 +3748,6 @@ host-suffix,jiehunmishu.com,reject
 host-suffix,jifeidandar.com,reject
 host-suffix,jifen.2345.com,reject
 host-suffix,jihehuaban.com,reject
-host-suffix,jihehuaban.com.cn,reject
 host-suffix,jimdo.com,reject
 host-suffix,jimeilm.com,reject
 host-suffix,jindu179.com,reject
@@ -3853,7 +3758,6 @@ host-suffix,jinsha11833.com,reject
 host-suffix,jinshagt222.com,reject
 host-suffix,jisucn.com,reject
 host-suffix,jiu.njdkgm.com,reject
-host-suffix,jiubuhua.com,reject
 host-suffix,jiuku.cc,reject
 host-suffix,jiyou2014.com,reject
 host-suffix,jizzads.com,reject
@@ -3881,7 +3785,6 @@ host-suffix,jossuer.net,reject
 host-suffix,joyfuldoors.com,reject
 host-suffix,jp88.cc,reject
 host-suffix,jph.itiexue.net,reject
-host-suffix,jpush.cn,reject
 host-suffix,jpush.html5.qq.com,reject
 host-suffix,jqmt.qq.com,reject
 host-suffix,jqz9.com,reject
@@ -3995,7 +3898,6 @@ host-suffix,jusha.com,reject
 host-suffix,jutou5.com,reject
 host-suffix,juzi.cn,reject
 host-suffix,juzilm.com,reject
-host-suffix,jwg365.cn,reject
 host-suffix,jwpltx.com,reject
 host-suffix,jwqj.net,reject
 host-suffix,jwz.3conline.com,reject
@@ -4031,7 +3933,6 @@ host-suffix,ketchapp.org,reject
 host-suffix,keydot.net,reject
 host-suffix,keyrun.cn,reject
 host-suffix,keyrun.com,reject
-host-suffix,keyshot.cc,reject
 host-suffix,keystone.mwbsys.com,reject
 host-suffix,keyyou.net,reject
 host-suffix,kfewaz.zh1155.com,reject
@@ -4042,7 +3943,6 @@ host-suffix,kgmobilestat.kugou.com,reject
 host-suffix,kguke.com,reject
 host-suffix,kho3au7l4z.me,reject
 host-suffix,kicnse.com,reject
-host-suffix,kingdeecn.cn,reject
 host-suffix,kingwam.com,reject
 host-suffix,kiss.blockplus.cc,reject
 host-suffix,kjgen.com,reject
@@ -4099,11 +3999,8 @@ host-suffix,kuaigao.rrsdl.com,reject
 host-suffix,kuaikaiapp.com,reject
 host-suffix,kuaikan.netmon.360safe.com,reject
 host-suffix,kuaipai666.cn,reject
-host-suffix,kuaizip.com,reject
-host-suffix,kualianyingxiao.cn,reject
 host-suffix,kudifish.com,reject
 host-suffix,kuguopush.com,reject
-host-suffix,kumihua.com,reject
 host-suffix,kuwoyy.com,reject
 host-suffix,kuyic.m.gxwztv.com,reject
 host-suffix,kwmsg.kuwo.cn,reject
@@ -4208,7 +4105,6 @@ host-suffix,load77.exelator.com,reject
 host-suffix,loading.baofeng5.baofeng.net,reject
 host-suffix,loadm.exelator.com,reject
 host-suffix,loandatec.com,reject
-host-suffix,localnetwork.uop,reject
 host-suffix,localytics.com,reject
 host-suffix,location.ximalaya.com,reject
 host-suffix,locdrop.query.yahoo.com,reject
@@ -4217,7 +4113,6 @@ host-suffix,log1.molitv.cn,reject
 host-suffix,log2.molitv.cn,reject
 host-suffix,log-dmp.suishenyun.cn,reject
 host-suffix,logonext.tv.kuyun.com,reject
-host-suffix,logoshejishi.com,reject
 host-suffix,logstat.caixin.com,reject
 host-suffix,logupdate.avlyun.sec.miui.com,reject
 host-suffix,loldy.jiangmg.com,reject
@@ -4236,7 +4131,6 @@ host-suffix,lrswl.com,reject
 host-suffix,ls.webmd.com,reject
 host-suffix,lsxmg.com,reject
 host-suffix,ltcprtc.com,reject
-host-suffix,ltheanine.cn,reject
 host-suffix,lthxz.cn,reject
 host-suffix,lu.sogou.com,reject
 host-suffix,lubosheng.cn,reject
@@ -4597,7 +4491,6 @@ host-suffix,ma.baidu.com,reject
 host-suffix,ma1.meishij.net,reject
 host-suffix,ma2.meishij.net,reject
 host-suffix,maccms.tan5858.com,reject
-host-suffix,mackeeper.com,reject
 host-suffix,macplatform.wondershare.com,reject
 host-suffix,mad.kuuad.com,reject
 host-suffix,mad.m.maxthon.cn,reject
@@ -4612,14 +4505,7 @@ host-suffix,magicwindow.cn,reject
 host-suffix,magnetic.t.domdex.com,reject
 host-suffix,maibahe300cc.com,reject
 host-suffix,mainbx.com,reject
-host-suffix,maipinshangmao.com,reject
-host-suffix,mairuan.cn,reject
-host-suffix,mairuan.com,reject
-host-suffix,mairuan.com.cn,reject
-host-suffix,mairuan.net,reject
-host-suffix,mairuanwang.com,reject
 host-suffix,maisoncherry.com,reject
-host-suffix,makeding.com,reject
 host-suffix,malacca.inveno.com,reject
 host-suffix,manage.wdfans.cn,reject
 host-suffix,maomaotang.com,reject
@@ -4646,7 +4532,6 @@ host-suffix,match.rundsp.com,reject
 host-suffix,matching.targeterra.com,reject
 host-suffix,material.mtty.xin,reject
 host-suffix,mathtag.com,reject
-host-suffix,mathtype.cn,reject
 host-suffix,maw.wnbfw.com,reject
 host-suffix,maxwebsearch.com,reject
 host-suffix,maysunmedia.com,reject
@@ -4693,7 +4578,6 @@ host-suffix,metrics.cnn.com,reject
 host-suffix,mfan.iclick.com.cn,reject
 host-suffix,mfm.video.qq.com,reject
 host-suffix,mfsr.lenovomm.com,reject
-host-suffix,mg.5pk,reject
 host-suffix,mg.games.sina.com.cn,reject
 host-suffix,mgid.com,reject
 host-suffix,mgldzcls.com,reject
@@ -4726,8 +4610,6 @@ host-suffix,millennialmedia.com,reject
 host-suffix,millwardbrownacsr.com,reject
 host-suffix,mimg.126.net,reject
 host-suffix,mimg.7791.com.cn,reject
-host-suffix,mindmanager.cc,reject
-host-suffix,mindmapper.cc,reject
 host-suffix,minesage.com,reject
 host-suffix,minfo.wps.cn,reject
 host-suffix,mingxianshanghang.cn,reject
@@ -4739,7 +4621,6 @@ host-suffix,mini2015.qq.com,reject
 host-suffix,minidcsc.kugou.com,reject
 host-suffix,minipage.2345.com,reject
 host-suffix,minisite.vidown.cn,reject
-host-suffix,minisplat.cn,reject
 host-suffix,miniye.xjts.cn,reject
 host-suffix,mip.yuelvxing.com,reject
 host-suffix,mipcache.bdstatic.com,reject
@@ -4750,10 +4631,8 @@ host-suffix,miui.hftaili.com,reject
 host-suffix,mivideo.g.mi.com,reject
 host-suffix,mj70.cn,reject
 host-suffix,mjs.csyymp4.com,reject
-host-suffix,mkitgfs.com,reject
 host-suffix,mlb.did.ijinshan.com,reject
 host-suffix,mlgrrqymdsyk.com,reject
-host-suffix,mlnbike.com,reject
 host-suffix,mlog.aipai.com,reject
 host-suffix,mlog.hiido.com,reject
 host-suffix,mlog.m1905.cn,reject
@@ -4865,7 +4744,6 @@ host-suffix,mxvp-feature-toggle-prod-1.zenmxapps.com,reject
 host-suffix,my1fc.m.b5200.net,reject
 host-suffix,my1fimg.m.b5200.net,reject
 host-suffix,myad.toocle.com,reject
-host-suffix,mycleanmymac.com,reject
 host-suffix,mydas.mobi,reject
 host-suffix,mydisplay.ctfile.com,reject
 host-suffix,myjsym.zichenit.com,reject
@@ -4918,7 +4796,6 @@ host-suffix,network.sofeminine.co.uk,reject
 host-suffix,networkbench.com,reject
 host-suffix,new.yokaunion.com,reject
 host-suffix,new.zhqiu.com,reject
-host-suffix,newapi.com,reject
 host-suffix,newrelic.com,reject
 host-suffix,news.51y5.net,reject
 host-suffix,news.58.com,reject
@@ -4943,7 +4820,6 @@ host-suffix,nextlnk9.com,reject
 host-suffix,nexus.ensighten.com,reject
 host-suffix,nfh.cnshef.com,reject
 host-suffix,ngads.go.com,reject
-host-suffix,nicelabel.cc,reject
 host-suffix,ninebox.cn,reject
 host-suffix,niurenw.com,reject
 host-suffix,niux88.com,reject
@@ -4981,8 +4857,6 @@ host-suffix,nsy.hnzyfs.com,reject
 host-suffix,nt.phpwind.com,reject
 host-suffix,ntalker.com,reject
 host-suffix,nterbx.com,reject
-host-suffix,ntfsformac.cc,reject
-host-suffix,ntfsformac.cn,reject
 host-suffix,nthyn.com,reject
 host-suffix,nvrentao8.com,reject
 host-suffix,nvshenfan.com,reject
@@ -4990,7 +4864,6 @@ host-suffix,nwejs.alcryp.com,reject
 host-suffix,nwejs.myzcoffice.com,reject
 host-suffix,nwwap.com,reject
 host-suffix,nxrhs.com,reject
-host-suffix,nxrxt.con,reject
 host-suffix,ny7f6goy.bid,reject
 host-suffix,nylalobghyhirgh.com,reject
 host-suffix,nysita.com,reject
@@ -5076,7 +4949,6 @@ host-suffix,otheve.play.aiseet.atianqi.com,reject
 host-suffix,othstr.play.aiseet.atianqi.com,reject
 host-suffix,ou188.com,reject
 host-suffix,overture.com,reject
-host-suffix,overturechina.com,reject
 host-suffix,ow.biqugego.com,reject
 host-suffix,ow.s1.shuhuangge.org,reject
 host-suffix,ow.s2.shuhuangge.org,reject
@@ -5155,7 +5027,6 @@ host-suffix,party-nngvitbizn.now.sh,reject
 host-suffix,pasco.cc,reject
 host-suffix,pass1.soogif.com,reject
 host-suffix,pass2.soogif.com,reject
-host-suffix,passwordrecovery.cn,reject
 host-suffix,passwz.com,reject
 host-suffix,pat.farvd.com,reject
 host-suffix,patriot.cs.pp.cn,reject
@@ -5166,7 +5037,6 @@ host-suffix,pb.s3wfg.com,reject
 host-suffix,pb.sogou.com,reject
 host-suffix,pb.sys.pp8.com,reject
 host-suffix,pb.wang502.com,reject
-host-suffix,pb3.pstatp.com,reject
 host-suffix,pbd.sogou.com,reject
 host-suffix,pbs.lenovomm.com,reject
 host-suffix,pc.107788.com,reject
@@ -5179,7 +5049,6 @@ host-suffix,pclog.suishenyun.net,reject
 host-suffix,pcmzn.com,reject
 host-suffix,pcsoftwords.dftoutiao.com,reject
 host-suffix,pcxzo.pluto.sogou.com,reject
-host-suffix,pdfexpert.cc,reject
 host-suffix,pdl.gionee.com,reject
 host-suffix,pdsjycm.com,reject
 host-suffix,pedailyu.com,reject
@@ -5192,7 +5061,6 @@ host-suffix,pf-2.pchome.net,reject
 host-suffix,pfp.sina.com.cn,reject
 host-suffix,pfpip.sina.com,reject
 host-suffix,pgdt.gtimg.cn,reject
-host-suffix,pgdt.ugdtimg.com,reject
 host-suffix,photo.dhford.cn,reject
 host-suffix,photo.lyghjzs.cn,reject
 host-suffix,photo.qianerbai.cn,reject
@@ -5236,7 +5104,6 @@ host-suffix,pingdom.net,reject
 host-suffix,pingma.qq.com,reject
 host-suffix,pingshetrip.com,reject
 host-suffix,pintour.com,reject
-host-suffix,pinzhitmall.com,reject
 host-suffix,pix.impdesk.com,reject
 host-suffix,pix.tagcdn.com,reject
 host-suffix,pixel.adsafeprotected.com,reject
@@ -5284,7 +5151,6 @@ host-suffix,pop.code.poyang.cn,reject
 host-suffix,pop.sjk.ijinshan.com,reject
 host-suffix,popads.net,reject
 host-suffix,popme.163.com,reject
-host-suffix,poppyta.com,reject
 host-suffix,popup.msn.com,reject
 host-suffix,popupad.cn,reject
 host-suffix,poster.weather.com.cn,reject
@@ -5344,7 +5210,6 @@ host-suffix,publicidad.tv,reject
 host-suffix,publish.ad.youth.cn,reject
 host-suffix,pubmatic.com,reject
 host-suffix,pubnative.net,reject
-host-suffix,pubnub.com,reject
 host-suffix,pubs.hiddennetwork.com,reject
 host-suffix,puds.test.uae.uc.cn,reject
 host-suffix,puds.ucweb.com,reject
@@ -5418,9 +5283,7 @@ host-suffix,qhl.bealge.sogou.com,reject
 host-suffix,qiailm.com,reject
 host-suffix,qianclick.baidu.com,reject
 host-suffix,qiaopiguniang.com,reject
-host-suffix,qichexin.com,reject
 host-suffix,qihaoqu.com,reject
-host-suffix,qinchugudao.com,reject
 host-suffix,qingqu.la,reject
 host-suffix,qiqipower.com,reject
 host-suffix,qiqivv.com,reject
@@ -5454,7 +5317,6 @@ host-suffix,qt.biqugezw.com,reject
 host-suffix,qt002x.corp.youdao.com,reject
 host-suffix,qtmojo.cn,reject
 host-suffix,qtmojo.com,reject
-host-suffix,quanliyouxi.cn,reject
 host-suffix,quansj.cn,reject
 host-suffix,quantcount.com,reject
 host-suffix,quantserve.com,reject
@@ -5464,7 +5326,6 @@ host-suffix,questionmarket.com,reject
 host-suffix,qujishu.com,reject
 host-suffix,qumi.com,reject
 host-suffix,qupinhj.com,reject
-host-suffix,qutaobi.com,reject
 host-suffix,quw18.com,reject
 host-suffix,quyaoya.com,reject
 host-suffix,qweqwe.mctvhp.cn,reject
@@ -5612,7 +5473,6 @@ host-suffix,rutrk.org,reject
 host-suffix,ruxianke.com,reject
 host-suffix,rwjfs.com,reject
 host-suffix,rxwan.com,reject
-host-suffix,ry51w.cn,reject
 host-suffix,s.0.0.0.0.cn,reject
 host-suffix,s.051352.com,reject
 host-suffix,s.0594529.com,reject
@@ -5759,7 +5619,6 @@ host-suffix,sdk.open.phone.igexin.com,reject
 host-suffix,sdk.open.talk.gepush.com,reject
 host-suffix,sdk.open.talk.igexin.com,reject
 host-suffix,sdkapp.mobile.sina.cn,reject
-host-suffix,sdkapp.uve.weibo.com,reject
 host-suffix,sdkclick.mobile.sina.cn,reject
 host-suffix,sdkconfig.ad.intl.xiaomi.com,reject
 host-suffix,sdkdm.com,reject
@@ -5785,7 +5644,6 @@ host-suffix,security.browser.miui.com,reject
 host-suffix,seen.h01ce.cn,reject
 host-suffix,seen.hgo7r.cn,reject
 host-suffix,seg.sharethis.com,reject
-host-suffix,segment.com,reject
 host-suffix,sell1.etlong.com,reject
 host-suffix,sensorsdata.ruguoapp.com,reject
 host-suffix,serial.alcohol-soft.com,reject
@@ -5800,9 +5658,7 @@ host-suffix,serving-sys.com,reject
 host-suffix,sestat.baidu.com,reject
 host-suffix,setting.snswin.qq.com,reject
 host-suffix,sezvc.com,reject
-host-suffix,sf3-fe-tos.pglstatp-toutiao.com,reject
 host-suffix,sfloushi.com,reject
-host-suffix,sg536.cn,reject
 host-suffix,sgbfjs.info,reject
 host-suffix,sgg.southcn.com,reject
 host-suffix,sgvip.chinahdcm.com,reject
@@ -5813,7 +5669,6 @@ host-suffix,shama5.com,reject
 host-suffix,shanghaironghua.com,reject
 host-suffix,shanglinli.com,reject
 host-suffix,shangz99991.com,reject
-host-suffix,shankejingling.com,reject
 host-suffix,share.gzdsw.com,reject
 host-suffix,shared.youdao.com,reject
 host-suffix,sharedaddomain.com,reject
@@ -5853,16 +5708,6 @@ host-suffix,shxinjie.cn,reject
 host-suffix,shzyjbr.wtdtjs.rocks,reject
 host-suffix,si9377.com,reject
 host-suffix,sicentlife.com,reject
-host-suffix,sifubo.cn,reject
-host-suffix,sifuce.cn,reject
-host-suffix,sifuda.cn,reject
-host-suffix,sifufu.cn,reject
-host-suffix,sifuge.cn,reject
-host-suffix,sifugu.cn,reject
-host-suffix,sifuhe.cn,reject
-host-suffix,sifuhu.cn,reject
-host-suffix,sifuji.cn,reject
-host-suffix,sifuka.cn,reject
 host-suffix,sigbusa.com,reject
 host-suffix,sigo99.com,reject
 host-suffix,simba.m.taobao.com,reject
@@ -5895,7 +5740,6 @@ host-suffix,sm1.todgo.com,reject
 host-suffix,sm2.todgo.com,reject
 host-suffix,smartmad.com,reject
 host-suffix,smblock.s3.amazonaws.com,reject
-host-suffix,smgru.net,reject
 host-suffix,smucdn.com,reject
 host-suffix,smxay.com,reject
 host-suffix,smxsg.com,reject
@@ -6084,9 +5928,7 @@ host-suffix,sync-eu.exe.bid,reject
 host-suffix,sync-tm.everesttech.net,reject
 host-suffix,syndication.intel.com,reject
 host-suffix,syndication.jsadapi.com,reject
-host-suffix,syndication.twitter.com,reject
 host-suffix,syndication1.viraladnetwork.net,reject
-host-suffix,syndication-o.twitter.com,reject
 host-suffix,syofew6o.net,reject
 host-suffix,sys.zhangyue.com,reject
 host-suffix,sysdig.com,reject
@@ -6147,7 +5989,6 @@ host-suffix,taobaly.cn,reject
 host-suffix,taobaoaliyun.cn,reject
 host-suffix,taobaobo5.com,reject
 host-suffix,taobayun.cn,reject
-host-suffix,taoggou.com,reject
 host-suffix,taohanpai.com,reject
 host-suffix,taomato.com,reject
 host-suffix,tapjoy.cn,reject
@@ -6167,7 +6008,6 @@ host-suffix,tc600.com,reject
 host-suffix,tcad.wedolook.com,reject
 host-suffix,tcjy66.cc,reject
 host-suffix,tcss.qq.com,reject
-host-suffix,tcxshop.com,reject
 host-suffix,td.xue63.com,reject
 host-suffix,tdayi.com,reject
 host-suffix,t-e.flyme.cn,reject
@@ -6206,7 +6046,6 @@ host-suffix,tianqi777.com,reject
 host-suffix,tianyanzs.com,reject
 host-suffix,ticcdn.com,reject
 host-suffix,timelog.moviebox.baofeng.com,reject
-host-suffix,tiqcdn.com,reject
 host-suffix,titan.babytree.com,reject
 host-suffix,titan01.babytree.com,reject
 host-suffix,titi.qifajiang.cn,reject
@@ -6214,7 +6053,6 @@ host-suffix,tjf.lyhuayun.com,reject
 host-suffix,tjhuajiantang.com,reject
 host-suffix,tjlog.easou.com,reject
 host-suffix,tjlog.ps.easou.com,reject
-host-suffix,tjqonline.cn,reject
 host-suffix,tjs.sjs.sinajs.cn,reject
 host-suffix,tk.baidu.com,reject
 host-suffix,tkd777.cn,reject
@@ -6233,7 +6071,6 @@ host-suffix,toourbb.com,reject
 host-suffix,top.h.qhimg.com,reject
 host-suffix,top.h.qhmsg.com,reject
 host-suffix,top267.com,reject
-host-suffix,topitme.com,reject
 host-suffix,total.xinmin.cn,reject
 host-suffix,touclick.com,reject
 host-suffix,toutiao.2haha.com,reject
@@ -6277,15 +6114,12 @@ host-suffix,tuanxue360.net,reject
 host-suffix,tui.gtimg.com,reject
 host-suffix,tui1999.com,reject
 host-suffix,tui98.cn,reject
-host-suffix,tuia.cn,reject
 host-suffix,tuidang.org,reject
 host-suffix,tuigoo.com,reject
 host-suffix,tuiguang.178.com,reject
 host-suffix,tuiguang.meitu.com,reject
 host-suffix,tuijian.baidu.com,reject
-host-suffix,tuipenguin.com,reject
 host-suffix,tuisong.baidu.com,reject
-host-suffix,tuitiger.com,reject
 host-suffix,tuituigui19999.com,reject
 host-suffix,tujidao.com,reject
 host-suffix,tukeai.com,reject
@@ -6363,7 +6197,6 @@ host-suffix,uk3oi.adgze.cn,reject
 host-suffix,ukeiae.com,reject
 host-suffix,ulic.baidu.com,reject
 host-suffix,ulink.cc,reject
-host-suffix,ultraiso.net,reject
 host-suffix,um.simpli.fi,reject
 host-suffix,um0592.com,reject
 host-suffix,um2.eqads.com,reject
@@ -6424,7 +6257,6 @@ host-suffix,urhu.cn,reject
 host-suffix,uri6.com,reject
 host-suffix,url.222bz.com,reject
 host-suffix,url.tudown.com,reject
-host-suffix,urls.api.twitter.com,reject
 host-suffix,us.bannyat.com,reject
 host-suffix,user.tiankongzudui.com,reject
 host-suffix,usercollection.chinadaily.com.cn,reject
@@ -6467,7 +6299,6 @@ host-suffix,vda.17173.com,reject
 host-suffix,vdapprecv.app.cntvwb.cn,reject
 host-suffix,vdazz.net,reject
 host-suffix,vedeh.com,reject
-host-suffix,vegaschina.cn,reject
 host-suffix,vegent.cn,reject
 host-suffix,vendor1.fitschigogerl.com,reject
 host-suffix,verdict.abc.go.com,reject
@@ -6592,7 +6423,6 @@ host-suffix,web.sogou.com,reject
 host-suffix,webd.home.news.cn,reject
 host-suffix,webdissector.com,reject
 host-suffix,webkooo.com,reject
-host-suffix,weblb-wg.gslb.spotify.com,reject
 host-suffix,webmaster.extabit.com,reject
 host-suffix,webmine.cz,reject
 host-suffix,webstat.kuwo.cn,reject
@@ -6711,7 +6541,6 @@ host-suffix,wwww.640640.com,reject
 host-suffix,wwww.649649.com,reject
 host-suffix,wx.paigu.com,reject
 host-suffix,wx.xwjqr.com,reject
-host-suffix,wx16999.com,reject
 host-suffix,wxaw.tiantongmaoyi.com,reject
 host-suffix,wxb.wxbdfm.com,reject
 host-suffix,wxmmh.net,reject
@@ -6784,10 +6613,8 @@ host-suffix,xiacaidd.com,reject
 host-suffix,xianliao.me,reject
 host-suffix,xiaobiaoucai.cn,reject
 host-suffix,xiaohei.com,reject
-host-suffix,xiaohuau.xyz,reject
 host-suffix,xiaohui2.cn,reject
 host-suffix,xiaomiir.yaokantv.com,reject
-host-suffix,XiaoQiang,reject
 host-suffix,xiaoshuo.kp53.cn,reject
 host-suffix,xiaoshuo.zhandao.net,reject
 host-suffix,xiaoyang.mobi,reject
@@ -6828,7 +6655,6 @@ host-suffix,xlylqx.com,reject
 host-suffix,xm9178.com,reject
 host-suffix,xmcmn.com,reject
 host-suffix,xmcxz.com,reject
-host-suffix,xmindchina.net,reject
 host-suffix,xmnmeu.cn,reject
 host-suffix,xmrts.com,reject
 host-suffix,xmshqh.com,reject
@@ -6852,7 +6678,6 @@ host-suffix,xrain.net,reject
 host-suffix,xs.1drj.com,reject
 host-suffix,xs.he9630.com,reject
 host-suffix,xs.swagger1.com,reject
-host-suffix,xshellcn.com,reject
 host-suffix,xstar.cc,reject
 host-suffix,xszqapp.com,reject
 host-suffix,xtcdbb.cn,reject
@@ -6942,7 +6767,6 @@ host-suffix,yidulive.net,reject
 host-suffix,yieldmanager.com,reject
 host-suffix,yigao.com,reject
 host-suffix,yigyx.com,reject
-host-suffix,yihuifu.cn,reject
 host-suffix,yiiwoo.com,reject
 host-suffix,yijia2009.com,reject
 host-suffix,yijifen.com,reject
@@ -6950,17 +6774,14 @@ host-suffix,yiluup.com,reject
 host-suffix,yin1.zgpingshu.com,reject
 host-suffix,yingxiao.baidu.com,reject
 host-suffix,yinhaijuan.com,reject
-host-suffix,yinmong.com,reject
 host-suffix,yinooo.com,reject
 host-suffix,yinyuehu.cn,reject
 host-suffix,yiqifa.com,reject
 host-suffix,yiranxian.cn,reject
-host-suffix,yitaopt.com,reject
 host-suffix,yiwk.com,reject
 host-suffix,yiwuds.com,reject
 host-suffix,yixui.com,reject
 host-suffix,yizhenya.com,reject
-host-suffix,yjqiqi.com,reject
 host-suffix,yk0712.com,reject
 host-suffix,ykbei.com,reject
 host-suffix,ykjmy.com,reject
@@ -7014,14 +6835,11 @@ host-suffix,ytdksb.com,reject
 host-suffix,ytguowang.com,reject
 host-suffix,ytmx.2r3485.cn,reject
 host-suffix,ytsyyey.com,reject
-host-suffix,yuanchengxiezuo.com,reject
 host-suffix,yuanming.net,reject
 host-suffix,yueyelive.com,reject
 host-suffix,yug8.com,reject
-host-suffix,yukhj.com,reject
 host-suffix,yule8.net,reject
 host-suffix,yulzs.com,reject
-host-suffix,yun.lvehaisen.com,reject
 host-suffix,yun.rili.cn,reject
 host-suffix,yun.tuisnake.com,reject
 host-suffix,yun.yuyiya.com,reject
@@ -7061,7 +6879,6 @@ host-suffix,zampdsp.com,reject
 host-suffix,zantainet.com,reject
 host-suffix,zapads.zapak.com,reject
 host-suffix,zb.nxing.cn,reject
-host-suffix,zbrushcn.com,reject
 host-suffix,zbz.m.qxs.la,reject
 host-suffix,zcdsp.com,reject
 host-suffix,zcrtd.com,reject
@@ -7080,10 +6897,8 @@ host-suffix,zgyemy.com,reject
 host-suffix,zhanzhang.net,reject
 host-suffix,zhao258.com,reject
 host-suffix,zhaoshang8.com,reject
-host-suffix,zhaozecheng.cn,reject
 host-suffix,zheng.cs12d.com,reject
 host-suffix,zhengjian.org,reject
-host-suffix,zhenxinet.com,reject
 host-suffix,zhichi08.com,reject
 host-suffix,zhidian3g.cn,reject
 host-suffix,zhifenjie.com,reject
@@ -7102,7 +6917,6 @@ host-suffix,zhushou.2345.com,reject
 host-suffix,zhuuv.maoyumao.net,reject
 host-suffix,zhwnlapi.etouch.cn,reject
 host-suffix,zhybzp.cn,reject
-host-suffix,zhzzx.com,reject
 host-suffix,zisunion.com,reject
 host-suffix,zizcy.com,reject
 host-suffix,zjbdt.com,reject
@@ -7135,7 +6949,6 @@ host-suffix,ztxbd.com,reject
 host-suffix,zuche321.com,reject
 host-suffix,zuiceshi.net,reject
 host-suffix,zuimeitianqi.inveno.com,reject
-host-suffix,zunmi.cn,reject
 host-suffix,zws.avvo.com,reject
 host-suffix,zx.baosmx.com,reject
 host-suffix,zxcs.ggwan.com,reject
@@ -7155,7 +6968,6 @@ host-suffix,zz.bdstatic.com,reject
 host-suffix,zz123.com,reject
 host-suffix,zzbaowen.com,reject
 host-suffix,zzcw.office-mall.net,reject
-host-suffix,zzd6.com,reject
 host-suffix,zzpush.58.com,reject
 host-suffix,zzrcz.com,reject
 host-suffix,zzsx8.com,reject
@@ -7163,92 +6975,75 @@ host-suffix,zzz7.52896368.com,reject
 host-suffix,zzzzz4.52896368.com,reject
 
 # > Baidu
-HOST,duclick.baidu.com,reject
-HOST,hm.baidu.com,reject
-HOST,hmma.baidu.com,reject
-HOST,mobads.baidu.com,reject
-HOST,mobads-logs.baidu.com,reject
-HOST,nsclick.baidu.com,reject
-HOST,wn.pos.baidu.com,reject
-HOST,ps.map.baidu.com,reject
-HOST,offnavi.map.baidu.com,reject
-HOST,newvector.map.baidu.com,reject
-HOST,ulog.imap.baidu.com,reject
-HOST,newloc.map.n.shifen.com,reject
+host,duclick.baidu.com,reject
+host,hm.baidu.com,reject
+host,hmma.baidu.com,reject
+host,mobads.baidu.com,reject
+host,mobads-logs.baidu.com,reject
+host,nsclick.baidu.com,reject
+host,ulog.imap.baidu.com,reject
 
 # > Bilibili
-HOST,miniapp.bilibili.com,reject
-HOST,thirdparty.biliapi.com,reject
+host,thirdparty.biliapi.com,reject
 
 # > ele
-HOST,log.star.ele.me,reject
+host,log.star.ele.me,reject
 
 # > Netease
-HOST,ad.bn.netease.com,reject
-HOST,iadmat.nosdn.127.net,reject
-HOST,iadmusicmatvideo.music.126.net,reject
-HOST,log.yex.youdao.com,reject
-HOST,log-yex.youdao.com,reject
-HOST,mr.da.netease.com,reject
-HOST,n.3g.163.com,reject
-HOST,pr.da.netease.com,reject
-HOST,rd.da.netease.com,reject
-HOST,wr.da.netease.com,reject
+host,ad.bn.netease.com,reject
+host,iadmat.nosdn.127.net,reject
+host,iadmusicmatvideo.music.126.net,reject
+host,log.yex.youdao.com,reject
+host,log-yex.youdao.com,reject
+host,mr.da.netease.com,reject
+host,n.3g.163.com,reject
+host,pr.da.netease.com,reject
+host,rd.da.netease.com,reject
+host,wr.da.netease.com,reject
 
 # > Zhihu
-HOST,appcloud2.in.zhihu.com,reject
-HOST,mqtt.zhihu.com,reject
-HOST,sugar.zhihu.com,reject
-HOST,zhihu-analytics.zhihu.com,reject
-HOST,zhihu-web-analytics.zhihu.com,reject
-HOST,118.89.204.198,reject
+host,sugar.zhihu.com,reject
+host,zhihu-analytics.zhihu.com,reject
+host,zhihu-web-analytics.zhihu.com,reject
 host-suffix,xdrig.com,reject
 host-suffix,zhihu.xmcimg.com,reject
-IP-CIDR,39.107.15.115/32,reject
-IP-CIDR,47.89.59.182/32,reject
-IP-CIDR,103.49.209.27/32,reject
-IP-CIDR,118.89.204.198/32,reject
-IP-CIDR,123.56.152.96/32,reject
-IP6-CIDR,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,reject
-USER-AGENT,AVOS*,reject
+ip-cidr,118.89.204.198/32,reject,no-resolve
+ip6-cidr,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,reject,no-resolve
 
-# > China Net
-IP-CIDR,61.160.200.223/32,reject
-IP-CIDR,61.160.200.242/32,reject
-IP-CIDR,61.160.200.252/32,reject
-IP-CIDR,61.174.50.214/32,reject
-IP-CIDR,111.175.220.163/32,reject
-IP-CIDR,111.175.220.164/32,reject
-IP-CIDR,124.232.160.178/32,reject
-IP-CIDR,175.6.223.15/32,reject
-IP-CIDR,183.59.53.237/32,reject
-IP-CIDR,218.93.127.37/32,reject
-IP-CIDR,221.228.17.152/32,reject
-IP-CIDR,221.231.6.79/32,reject
-IP-CIDR,222.186.61.91/32,reject
-IP-CIDR,222.186.61.95/32,reject
-IP-CIDR,222.186.61.96/32,reject
-IP-CIDR,222.186.61.97/32,reject
-
-# > China Unicom
-IP-CIDR,106.75.231.48/32,reject
-IP-CIDR,119.4.249.166/32,reject
-IP-CIDR,220.196.52.141/32,reject
-IP-CIDR,221.6.4.148/32,reject
-
-# > China Mobile
-IP-CIDR,114.247.28.96/32,reject
-IP-CIDR,221.179.131.72/32,reject
-IP-CIDR,221.179.140.145/32,reject
-
-# > Dr.Peng
-IP-CIDR,10.72.25.0/24,reject
-IP-CIDR,115.182.16.79/32,reject
-IP-CIDR,118.144.88.126/32,reject
-IP-CIDR,118.144.88.215/32,reject
-IP-CIDR,120.76.189.132/32,reject
-IP-CIDR,124.14.21.147/32,reject
-IP-CIDR,124.14.21.151/32,reject
-IP-CIDR,180.166.52.24/32,reject
-IP-CIDR,220.115.251.25/32,reject
-IP-CIDR,222.73.156.235/32,reject
+# >> 字节跳动穿山甲 (Pangle)
+host-suffix,pangolin-sdk-toutiao.com,reject
+host-suffix,pangolin-sdk-toutiao-b.com,reject
+host-suffix,pangolin-sdk-toutiao1.com,reject
+host-suffix,pglstatp-toutiao.com,reject
+host-suffix,pangle.io,reject
+host-suffix,byteadverts.com,reject
+host-suffix,ctobsnssdk.com,reject
+host-suffix,ad.zijieapi.com,reject
+# >> 腾讯优量汇 (GDT)
+host-suffix,e.qq.com,reject
+host-suffix,gdt.qq.com,reject
+host-suffix,ugdtimg.com,reject
+# >> 快手广告联盟
+host-suffix,e.kuaishou.com,reject
+host-suffix,adukwai.com,reject
+host-suffix,adkwai.com,reject
+# >> 百度百青藤联盟
+host-suffix,pos.baidu.com,reject
+host-suffix,cpro.baidustatic.com,reject
+host-suffix,dup.baidustatic.com,reject
+# >> 开屏与摇一摇第三方广告联盟 (倍孜 / 章鱼 / 瑞狮 / Sigmob / TopOn / 汇量)
+host-suffix,beizi.biz,reject
+host-suffix,adintl.cn,reject
+host-suffix,vlion.cn,reject
+host-suffix,sigmob.cn,reject
+host-suffix,anythinktech.com,reject
+host-suffix,mintegral.com,reject
+# >> 高频应用自有广告域名补充
+host-suffix,cm.bilibili.com,reject
+host-suffix,ad.weibo.com,reject
+host,adstrategy.biz.weibo.com,reject
+host,boot.biz.weibo.com,reject
+host-suffix,t-ads.xiaohongshu.com,reject
+host-suffix,ads-img-qc.xhscdn.com,reject
+host-suffix,ads-video-qc.xhscdn.com,reject
+host-suffix,unityads.unity3d.com,reject

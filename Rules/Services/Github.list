@@ -1,6 +1,6 @@
 # ==========================================================
 # Quantumult X 分流规则：GitHub + GitHub Copilot 优化版
-# 更新：2026-11-24
+# 更新：2026-12-13
 # 策略组：Github（与原规则保持一致，可直接替换）
 # ==========================================================
 
@@ -11,25 +11,30 @@ host-suffix,github.io,Github
 host-suffix,github.dev,Github
 host-suffix,github.blog,Github
 host-suffix,github.community,Github
+host-suffix,github.design,Github
 host-suffix,githubstatus.com,Github
 
 # >> Github Assets（含 raw / objects / avatars / release-assets / copilot-proxy 等）
 host-suffix,githubusercontent.com,Github
 host-suffix,githubassets.com,Github
 
-# >> Github Features
+# >> Github Features & Verification
 host-suffix,ghcr.io,Github
+host-suffix,gh.io,Github
 host-suffix,githubapp.com,Github
+host-suffix,githubcodespaces.com,Github
 host-suffix,githubpreview.dev,Github
+host-suffix,octocaptcha.com,Github
 host-suffix,dependabot.com,Github
 host-suffix,git.io,Github
 host-suffix,repo.new,Github
 
-# >> Github CDN
-host-suffix,github-cloud.s3.amazonaws.com,Github
+# >> Github CDN & Release S3 Storage Buckets
+host-wildcard,github-*.s3.amazonaws.com,Github
 host-suffix,github-avatars.oss-cn-hongkong.aliyuncs.com,Github
 
 # >> Github Other
+host-suffix,atom.io,Github
 host-suffix,githubnext.com,Github
 host-suffix,githubuniverse.com,Github
 host-suffix,githubhackathon.com,Github
@@ -42,7 +47,7 @@ host-suffix,opensource.guide,Github
 host-suffix,githubcopilot.com,Github
 # >> VS Code 实验/功能开关（Copilot Chat 依赖）
 host-suffix,default.exp-tas.com,Github
-# >> Copilot 云端会话 WebSocket（Copilot coding agent）
+# >> Copilot 云端会话 WebSocket（Copilot coding agent 官方防火墙白名单）
 host-suffix,webpubsub.azure.com,Github
 
 # > 可选（默认关闭）

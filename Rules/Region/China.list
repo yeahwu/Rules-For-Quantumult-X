@@ -1,6 +1,6 @@
 # ==========================================================
 # Quantumult X 分流规则：China 国内网站/应用直连列表
-# 更新：2026-12-08
+# 更新：2026-12-13
 # ==========================================================
 
 # > 常用客户端 UA
@@ -12,7 +12,6 @@ user-agent,Best%20Trace*,direct
 user-agent,cmblife*,direct
 user-agent,eusoft_ting_en_iphone,direct
 user-agent,MicroMessenger*,direct
-user-agent,MicroMessenger%20Client,direct
 user-agent,Moke*,direct
 user-agent,NeteaseMusic*,direct
 user-agent,osee2unifiedRelease*,direct
@@ -21,13 +20,15 @@ user-agent,TIM*,direct
 user-agent,ting_en,direct
 user-agent,WeChat*,direct
 
-# > 阿里巴巴 / 淘宝 / 支付宝 / 阿里云 / 阿里云盘 / 菜鸟
+# > 阿里巴巴 / 淘宝 / 支付宝 / 饿了么 / 阿里云 / 阿里云盘 / 菜鸟 / 语雀
 host-suffix,1688.com,direct
 host-suffix,aliapp.org,direct
 host-suffix,alibaba.com,direct
 host-suffix,alibabacloud.com,direct
+host-suffix,alibabausercontent.com,direct
 host-suffix,alicdn.com,direct
 host-suffix,alikunlun.com,direct
+host-suffix,alikunlun.net,direct
 host-suffix,alipan.com,direct
 host-suffix,alipay.com,direct
 host-suffix,alipayobjects.com,direct
@@ -39,7 +40,11 @@ host-suffix,amap.com,direct
 host-suffix,autonavi.com,direct
 host-suffix,cainiao.com,direct
 host-suffix,dingtalk.com,direct
+host-suffix,ele.me,direct
+host-suffix,elemecdn.com,direct
 host-suffix,fliggy.com,direct
+host-suffix,kunlunar.com,direct
+host-suffix,kunlunca.com,direct
 host-suffix,mmstat.com,direct
 host-suffix,mxhichina.com,direct
 host-suffix,soku.com,direct
@@ -47,30 +52,39 @@ host-suffix,taobao.com,direct
 host-suffix,tbcache.com,direct
 host-suffix,tmall.com,direct
 host-suffix,tmall.hk,direct
+host-suffix,ucweb.com,direct
 host-suffix,ykimg.com,direct
 host-suffix,youku.com,direct
+host-suffix,yuque.com,direct
 
-# > 腾讯 / 微信 / QQ / 腾讯云
+# > 腾讯 / 微信 / QQ / 腾讯云 / 酷狗
+host-suffix,foxmail.com,direct
 host-suffix,gtimg.com,direct
 host-suffix,idqqimg.com,direct
 host-suffix,igamecj.com,direct
+host-suffix,kugou.com,direct
 host-suffix,myapp.com,direct
 host-suffix,myqcloud.com,direct
 host-suffix,qcloud.com,direct
 host-suffix,qcloudimg.com,direct
 host-suffix,qq.com,direct
+host-suffix,qqmail.com,direct
 host-suffix,servicewechat.com,direct
 host-suffix,tencent.com,direct
 host-suffix,tencent-cloud.net,direct
 host-suffix,tencentcloud.com,direct
 host-suffix,tenpay.com,direct
+host-suffix,wechat.com,direct
+host-suffix,wecom.work,direct
+host-suffix,wegame.com,direct
 host-suffix,weixinbridge.com,direct
 host-suffix,weiyun.com,direct
 
-# > 字节跳动 / 抖音 / 今日头条 / 飞书 / 火山引擎
+# > 字节跳动 / 抖音 / 今日头条 / 西瓜 / 汽水 / 懂车帝 / 飞书 / 火山引擎
 host-suffix,bdurl.net,direct
 host-suffix,bytedance.com,direct
 host-suffix,byteimg.com,direct
+host-suffix,dongchedi.com,direct
 host-suffix,doubao.com,direct
 host-suffix,douyin.com,direct
 host-suffix,douyincdn.com,direct
@@ -80,7 +94,10 @@ host-suffix,douyinvod.com,direct
 host-suffix,feishucdn.com,direct
 host-suffix,feishupkg.com,direct
 host-suffix,iesdouyin.com,direct
+host-suffix,ixigua.com,direct
+host-suffix,jianying.com,direct
 host-suffix,pstatp.com,direct
+host-suffix,qishui.com,direct
 host-suffix,snssdk.com,direct
 host-suffix,toutiao.com,direct
 host-suffix,volcengine.com,direct
@@ -96,6 +113,20 @@ host-suffix,biligame.com,direct
 host-suffix,bilivideo.com,direct
 host-suffix,hdslb.com,direct
 
+# > 爱奇艺 / 芒果 TV / 咪咕 / 央视网
+host-suffix,71.am,direct
+host-suffix,71edge.com,direct
+host-suffix,cctv.com,direct
+host-suffix,cctvpic.com,direct
+host-suffix,hunantv.com,direct
+host-suffix,iqiyi.com,direct
+host-suffix,iqiyipic.com,direct
+host-suffix,mgtv.com,direct
+host-suffix,migufun.com,direct
+host-suffix,miguvideo.com,direct
+host-suffix,qiyi.com,direct
+host-suffix,qiyipic.com,direct
+
 # > 百度
 host-suffix,baidu.com,direct
 host-suffix,baidubcr.com,direct
@@ -104,21 +135,29 @@ host-suffix,bcebos.com,direct
 host-suffix,bdimg.com,direct
 host-suffix,bdstatic.com,direct
 host-suffix,bdydns.com,direct
+host-suffix,bdydns.net,direct
 host-suffix,hao123.com,direct
 host-suffix,yunjiasu-cdn.net,direct
 
-# > 京东 & 拼多多
+# > 京东 / 拼多多 / 唯品会 / 得物
 host-suffix,360buy.com,direct
 host-suffix,360buyimg.com,direct
+host-suffix,appsimg.com,direct
+host-suffix,dewu.com,direct
 host-suffix,jcloudcs.com,direct
 host-suffix,jd.com,direct
 host-suffix,jd.hk,direct
+host-suffix,jdl.com,direct
 host-suffix,jdpay.com,direct
 host-suffix,pddpic.com,direct
 host-suffix,pinduoduo.com,direct
+host-suffix,poizon.com,direct
+host-suffix,vip.com,direct
 host-suffix,yangkeduo.com,direct
 
-# > 华为 / 小米 / 金山
+# > 华为 / 小米 / 金山 WPS
+host-suffix,cdnhwc1.com,direct
+host-suffix,cdnhwc2.com,direct
 host-suffix,dbankcdn.com,direct
 host-suffix,hicloud.com,direct
 host-suffix,huawei.com,direct
@@ -132,10 +171,12 @@ host-suffix,mi-img.com,direct
 host-suffix,mi.com,direct
 host-suffix,miui.com,direct
 host-suffix,miwifi.com,direct
+host-suffix,wps.com,direct
+host-suffix,wpscdn.com,direct
 host-suffix,xiaomi.com,direct
 host-suffix,xiaomi.net,direct
 
-# > 美团 / 大众点评 & 滴滴
+# > 美团 / 大众点评 / 滴滴 / 哈啰
 host-suffix,dianping.com,direct
 host-suffix,dpfile.com,direct
 host-suffix,maoyan.com,direct
@@ -144,6 +185,7 @@ host-suffix,meituan.com,direct
 host-suffix,meituan.net,direct
 host-suffix,sankuai.com,direct
 host-suffix,didiglobal.com,direct
+host-suffix,hellobike.com,direct
 host-suffix,udache.com,direct
 host-suffix,xiaojukeji.com,direct
 
@@ -154,6 +196,7 @@ host-suffix,127.net,direct
 host-suffix,163.com,direct
 host-suffix,163music.com,direct
 host-suffix,163yun.com,direct
+host-suffix,icourse163.org,direct
 host-suffix,lofter.com,direct
 host-suffix,netease.com,direct
 host-suffix,ydstatic.com,direct
@@ -180,7 +223,6 @@ host-suffix,v-56.com,direct
 host-suffix,sogo.com,direct
 host-suffix,sogou.com,direct
 host-suffix,sogoucdn.com,direct
-host-suffix,haosou.com,direct
 host-suffix,qhimg.com,direct
 host-suffix,qhres.com,direct
 host-suffix,qihucdn.com,direct
@@ -191,33 +233,43 @@ host-suffix,meitudata.com,direct
 host-suffix,meitustat.com,direct
 
 # > 国内 AI 与技术社区
+host-suffix,baichuan-ai.com,direct
 host-suffix,csdn.net,direct
 host-suffix,deepseek.com,direct
 host-suffix,docschina.org,direct
 host-suffix,gitee.com,direct
 host-suffix,kimi.com,direct
+host-suffix,minimaxi.com,direct
 host-suffix,oschina.net,direct
 host-suffix,qianwen.com,direct
+host-suffix,stepfun.com,direct
 host-suffix,tongyi.com,direct
 
-# > 其他常用国内网站、金融与生活服务
+# > 其他常用国内网站、银行银联与生活服务
+host-suffix,115.com,direct
+host-suffix,115cdn.com,direct
 host-suffix,36kr.com,direct
 host-suffix,58.com,direct
+host-suffix,95516.com,direct
 host-suffix,abchina.com,direct
-host-suffix,aicoinstorge.com,direct
 host-suffix,air-matters.com,direct
 host-suffix,aixifan.com,direct
 host-suffix,bankcomm.com,direct
 host-suffix,bdatu.com,direct
 host-suffix,beitaichufang.com,direct
 host-suffix,bosszhipin.com,direct
+host-suffix,c-ctrip.com,direct
 host-suffix,cailianpress.com,direct
 host-suffix,caiyunapp.com,direct
 host-suffix,camera360.com,direct
 host-suffix,ccb.com,direct
+host-suffix,cebbank.com,direct
+host-suffix,chaoxing.com,direct
+host-suffix,che168.com,direct
 host-suffix,chinaso.com,direct
 host-suffix,chuimg.com,direct
 host-suffix,chunyu.mobi,direct
+host-suffix,citicbank.com,direct
 host-suffix,cmbchina.com,direct
 host-suffix,cmbimg.com,direct
 host-suffix,cmfu.com,direct
@@ -259,17 +311,21 @@ host-suffix,jianshu.com,direct
 host-suffix,jianshu.io,direct
 host-suffix,jianshuapi.com,direct
 host-suffix,kaiyanapp.com,direct
+host-suffix,ke.com,direct
 host-suffix,keepcdn.com,direct
 host-suffix,kkmh.com,direct
 host-suffix,kuaidi100.com,direct
 host-suffix,lecloud.com,direct
 host-suffix,letv.com,direct
 host-suffix,letvcloud.com,direct
+host-suffix,lianjia.com,direct
 host-suffix,lizhi.io,direct
 host-suffix,luckincdn.com,direct
 host-suffix,luckincoffee.com,direct
 host-suffix,luckincoffeecdn.com,direct
 host-suffix,luojilab.com,direct
+host-suffix,ly.com,direct
+host-suffix,mafengwo.net,direct
 host-suffix,meizu.com,direct
 host-suffix,mob.com,direct
 host-suffix,moke.com,direct
@@ -284,8 +340,6 @@ host-suffix,qdaily.com,direct
 host-suffix,qidian.com,direct
 host-suffix,qdmm.com,direct
 host-suffix,qiniudn.com,direct
-host-suffix,qiyi.com,direct
-host-suffix,qiyipic.com,direct
 host-suffix,qunar.com,direct
 host-suffix,qunarzz.com,direct
 host-suffix,qyer.com,direct
@@ -295,7 +349,6 @@ host-suffix,sandai.net,direct
 host-suffix,seafile.com,direct
 host-suffix,sf-express.com,direct
 host-suffix,smzdm.com,direct
-host-suffix,soso.com,direct
 host-suffix,sspai.com,direct
 host-suffix,suning.com,direct
 host-suffix,takungpao.com,direct
@@ -303,13 +356,12 @@ host-suffix,tianyancha.com,direct
 host-suffix,tietuku.com,direct
 host-suffix,tudou.com,direct
 host-suffix,umengcloud.com,direct
+host-suffix,unionpay.com,direct
 host-suffix,upaiyun.com,direct
 host-suffix,upyun.com,direct
 host-suffix,uxengine.net,direct
 host-suffix,wandoujia.com,direct
 host-suffix,weidian.com,direct
-host-suffix,weiphone.com,direct
-host-suffix,weiphone.net,direct
 host-suffix,xiachufang.com,direct
 host-suffix,ximalaya.com,direct
 host-suffix,xinhuanet.com,direct
@@ -325,13 +377,16 @@ host-suffix,zhipin.com,direct
 
 # > 常见国内 CDN（已移除全球共用的 akadns.net）
 host-suffix,8686c.com,direct
+host-suffix,bsgslb.com,direct
 host-suffix,ccgslb.com,direct
 host-suffix,ccgslb.net,direct
 host-suffix,chinacache.net,direct
 host-suffix,clouddn.com,direct
+host-suffix,jomodns.com,direct
 host-suffix,ourdvs.com,direct
 host-suffix,qiniucdn.com,direct
 host-suffix,qyerstatic.com,direct
+host-suffix,trpcdn.net,direct
 host-suffix,xmcdn.com,direct
 
 # > 兜底规则 (.cn 顶级域与国内 GeoIP)

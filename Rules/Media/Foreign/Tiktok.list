@@ -1,41 +1,49 @@
 # ==========================================================
 # Quantumult X 分流规则：TikTok
-# 更新：2026-12-08
+# 更新：2026-12-13
 # ==========================================================
 
 user-agent,TikTok*,TikTok
 
-# > TikTok 核心主域与视频流 CDN
+# > TikTok 核心主域、视频流、直播流与商城 CDN
 host-suffix,tiktok.com,TikTok
+host-suffix,tik-tok.com,TikTok
 host-suffix,tiktokv.com,TikTok
 host-suffix,tiktokv.us,TikTok
 host-suffix,tiktokv.eu,TikTok
+host-suffix,tiktokw.us,TikTok
+host-suffix,tiktokw.eu,TikTok
 host-suffix,tiktokcdn.com,TikTok
 host-suffix,tiktokcdn-us.com,TikTok
 host-suffix,tiktokcdn-eu.com,TikTok
+host-suffix,tiktokrow-cdn.com,TikTok
 host-suffix,tik-tokapi.com,TikTok
 host-suffix,tiktokd.net,TikTok
 host-suffix,tiktokd.org,TikTok
 host-suffix,tiktokmusic.app,TikTok
-host,p16-tiktokcdn-com.akamaized.net,TikTok
+host-suffix,tiktokshop.com,TikTok
+host-suffix,tiktokglobalshop.com,TikTok
 
-# > 海外静态资源 / 接口 / 特效 CDN（不含 tiktok 字样，关键词无法兜底）
+# > 海外静态资源 / 接口 / 特效 / 直播 CDN（不含 tiktok 字样，已剔除国内抖音共用的 snssdk.com）
+host-suffix,ttlivecdn.com,TikTok
+host-suffix,ttoverseaus.net,TikTok
 host-suffix,ttwstatic.com,TikTok
 host-suffix,ttwebview.com,TikTok
 host-suffix,byteoversea.com,TikTok
 host-suffix,byteoversea.net,TikTok
+host-suffix,bytefcdn-oversea.com,TikTok
+host-suffix,byteicdn.com,TikTok
 host-suffix,ibytedtos.com,TikTok
 host-suffix,ibyteimg.com,TikTok
 host-suffix,ipstatp.com,TikTok
 host-suffix,isnssdk.com,TikTok
 host-suffix,sgpstatp.com,TikTok
-host-suffix,snssdk.com,TikTok
 host-suffix,bytedapm.com,TikTok
 host-suffix,bytegecko-i18n.com,TikTok
 host-suffix,byteintlapi.com,TikTok
+host-suffix,byteeffecttos-g.com,TikTok
 host-suffix,muscdn.com,TikTok
 host-suffix,musical.ly,TikTok
-host,lf16-effectcdn.byteeffecttos-g.com,TikTok
 host,lf16-pkgcdn.pitaya-clientai.com,TikTok
 
 # > 关键词兜底
