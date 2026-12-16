@@ -79,6 +79,17 @@ host-suffix,browser-intake-datadoghq.com,OpenAI
 host-suffix,browser-intake-us5-datadoghq.com,OpenAI
 host-suffix,us5.datadoghq.com,OpenAI
 
+# > Muse
+
+HOST-SUFFIX, muse.ai, OpenAI
+HOST-SUFFIX, metaaivm.com, OpenAI
+HOST-SUFFIX, metaaiusercontent.com, OpenAI
+HOST-SUFFIX, meta.ai, OpenAI
+HOST-SUFFIX, meta.com, OpenAI
+HOST-SUFFIX, facebook.com, OpenAI
+HOST-SUFFIX, fbcdn.net, OpenAI
+HOST-SUFFIX, fbsbx.com, OpenAI
+
 # > 支付（订阅页打不开时再启用；会影响其他使用 Stripe 的网站）
 # host-suffix,stripe.com,OpenAI
 # host-suffix,stripe.network,OpenAI
