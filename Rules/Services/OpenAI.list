@@ -24,6 +24,7 @@ host-suffix,openaiapi-site.azureedge.net,OpenAI
 host-suffix,chatgpt.livekit.cloud,OpenAI
 host-suffix,host.livekit.cloud,OpenAI
 host-suffix,turn.livekit.cloud,OpenAI
+host-suffix,vibes.ai,OpenAI
 
 # >> 人机验证（公开规则库收录）
 host,openai-api.arkoselabs.com,OpenAI
@@ -32,7 +33,7 @@ host,openai-api.arkoselabs.com,OpenAI
 # >> Claude 核心域名（官方网络要求；claude.com 已含 platform / mcp 子域，claude.ai 已含 downloads 子域）
 host-suffix,claude.ai,OpenAI
 host-suffix,claude.com,OpenAI
-# host-suffix,claude.app,OpenAI
+host-suffix,claude.app,OpenAI
 host-suffix,anthropic.com,OpenAI
 # Claude 官方短链接
 host-suffix,clau.de,OpenAI
@@ -45,7 +46,10 @@ host,cdn.usefathom.com,OpenAI
 
 # > 登录 / 人机验证 / 证书（两家共用，保证与主站同一出口 IP）
 # Cloudflare 人机验证（OpenAI 官方白名单）
-# host,challenges.cloudflare.com,OpenAI
+host,challenges.cloudflare.com,OpenAI
+
+host-suffix,hcaptcha.com,OpenAI
+
 # 证书校验（公开规则库收录）
 host-suffix,identrust.com,OpenAI
 # WorkOS 登录（OpenAI 官方白名单含 cdn / setup / forwarder 子域及以下两个图片域名）
@@ -89,6 +93,7 @@ HOST-SUFFIX, meta.com, OpenAI
 HOST-SUFFIX, facebook.com, OpenAI
 HOST-SUFFIX, fbcdn.net, OpenAI
 HOST-SUFFIX, fbsbx.com, OpenAI
+host-suffix,museai.com,OpenAI
 
 # > 支付（订阅页打不开时再启用；会影响其他使用 Stripe 的网站）
 # host-suffix,stripe.com,OpenAI
